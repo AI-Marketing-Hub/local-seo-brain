@@ -1,6 +1,6 @@
 {
   "schema": "local-seo-brain.source-ledger.v1",
-  "as_of": "2026-10-15",
+  "as_of": "2026-10-22",
   "notes": "Canonical evidence metadata. Web pages are not vendored; locators and dates are verified as of the pinned date.",
   "sources": [
     {
@@ -177,10 +177,10 @@
       "publisher": "Google Search Status Dashboard",
       "date": null,
       "updated_at": null,
-      "retrieved": "2026-10-15",
-      "retrieved_at": "2026-10-15",
-      "last_verified": "2026-10-15",
-      "refresh_due": "2026-10-22",
+      "retrieved": "2026-10-22",
+      "retrieved_at": "2026-10-22",
+      "last_verified": "2026-10-22",
+      "refresh_due": "2026-10-29",
       "source_type": "official-doc",
       "authority": "official",
       "review_state": "active",
@@ -192,7 +192,7 @@
         "search-update-events"
       ],
       "locator": "Ranking update incident history",
-      "refresh_result": "changed"
+      "refresh_result": "unchanged"
     },
     {
       "id": "google-search-doc-updates",
@@ -200,11 +200,11 @@
       "title": "Google Search Documentation Updates",
       "publisher": "Google Search Central",
       "date": null,
-      "updated_at": "2026-10-08",
-      "retrieved": "2026-10-15",
-      "retrieved_at": "2026-10-15",
-      "last_verified": "2026-10-15",
-      "refresh_due": "2026-10-22",
+      "updated_at": "2026-10-21",
+      "retrieved": "2026-10-22",
+      "retrieved_at": "2026-10-22",
+      "last_verified": "2026-10-22",
+      "refresh_due": "2026-10-29",
       "source_type": "official-doc",
       "authority": "official",
       "review_state": "active",
@@ -216,7 +216,7 @@
         "faq-rich-results-ended"
       ],
       "locator": "Documentation change history",
-      "refresh_result": "changed"
+      "refresh_result": "unchanged"
     },
     {
       "id": "google-ai-features",

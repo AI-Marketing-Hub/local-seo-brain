@@ -1,6 +1,6 @@
 {
   "schema": "local-seo-brain.claim-ledger.v1",
-  "as_of": "2026-10-15",
+  "as_of": "2026-10-22",
   "notes": "Canonical claim dispositions. Assessment and confidence are separate; deprecated historical material remains visible only behind the generated provenance boundary.",
   "claims": [
     {
@@ -560,8 +560,8 @@
       ],
       "contradicting_source_ids": [],
       "scope": "Google Search rich results",
-      "verified_at": "2026-10-15",
-      "refresh_due": "2026-10-22",
+      "verified_at": "2026-10-22",
+      "refresh_due": "2026-10-29",
       "owner": "evidence-lead",
       "notes": null,
       "claim_type": "policy",
@@ -1204,8 +1204,8 @@
       ],
       "contradicting_source_ids": [],
       "scope": "named historical events through review date; no causal diagnosis",
-      "verified_at": "2026-10-15",
-      "refresh_due": "2026-10-22",
+      "verified_at": "2026-10-22",
+      "refresh_due": "2026-10-29",
       "owner": "evidence-lead",
       "notes": null,
       "claim_type": "policy",
