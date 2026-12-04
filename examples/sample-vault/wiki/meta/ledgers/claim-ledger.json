@@ -175,7 +175,7 @@
       "reviewed_at": "2026-12-04",
       "risk": "normal",
       "supersedes": null,
-      "text": "A service-area business that does not serve customers at its address should remove or hide that address; storefront eligibility requires a real customer-facing location."
+      "text": "A service-area business that does not serve customers at its address should remove or hide that address. A business may show its address only where it serves customers in person; hybrid businesses also need permanent on-site signage."
     },
     "clm-28045a3480b0d3a84de5": {
       "assessment": "accepted",
@@ -232,7 +232,7 @@
       "reviewed_at": "2026-12-04",
       "risk": "normal",
       "supersedes": null,
-      "text": "Google Maps and Business Profile reviews prohibit incentives for posting, revising, or removing reviews, even when disclosed. Fake, gated, quota-driven, conflict-of-interest, selectively positive, or wording-manipulated reviews are prohibited."
+      "text": "Google Maps and Business Profile reviews prohibit incentives for posting, changing, or removing reviews; the policies name no exception for disclosed incentives. Fake, selectively solicited (gated), quota-driven, conflict-of-interest, or wording-manipulated reviews are prohibited."
     },
     "clm-3c4a0a3e2f0717ff50d9": {
       "assessment": "accepted",
@@ -425,7 +425,7 @@
       "reviewed_at": "2026-12-04",
       "risk": "normal",
       "supersedes": null,
-      "text": "Verification evidence must truthfully demonstrate business location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces."
+      "text": "Verification must demonstrate the business's location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces."
     },
     "clm-712b462a7dda68f541a0": {
       "assessment": "accepted",
@@ -459,7 +459,7 @@
       "confidence": "low",
       "evidence": [
         {
-          "locator": "PDF pp. 44–47; aggregated interaction evidence and NavBoost",
+          "locator": "PDF pp. 44–48; aggregated interaction evidence and NavBoost",
           "relation": "contradicts",
           "source_id": "src-57af35c3a95d547024f5"
         }
@@ -941,7 +941,7 @@
       "reviewed_at": "2026-12-04",
       "risk": "normal",
       "supersedes": null,
-      "text": "Google aggregator and supplier units support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator unit."
+      "text": "Google aggregator and supplier features (formerly units) support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator feature. Since 2026-12-04 both can appear in AI Mode and AI Overviews for EEA users when the site stays included in Search generative AI features; South Africa coverage is limited to hotels and flights."
     },
     "clm-ad6d9ed13b9a4fbdc41f": {
       "assessment": "accepted",
@@ -1160,7 +1160,7 @@
       "reviewed_at": "2026-12-04",
       "risk": "normal",
       "supersedes": null,
-      "text": "PBNs, paid ranking links without qualification, optimized forum/comment links, and link networks created primarily to manipulate ranking violate Google's spam policies."
+      "text": "Links created primarily to manipulate search rankings violate Google's spam policies, including paid links without qualification, excessive link exchanges, automated link programs, and forum or comment links with optimized anchors. The policy does not name private blog networks or link networks, but they fall under this definition when built to manipulate ranking."
     },
     "clm-edc5880d1dbed8fead44": {
       "assessment": "unsupported",

@@ -16,15 +16,15 @@ The API facts below document platform fields only. Local SEO Brain imports expor
 
 ## Current evidence
 
-A service-area business that does not serve customers at its address should remove or hide that address; storefront eligibility requires a real customer-facing location. (Claim: gbp-address-service-area; sources: google-gbp-representation-guidelines, google-gbp-service-areas.)
+A service-area business that does not serve customers at its address should remove or hide that address. A business may show its address only where it serves customers in person; hybrid businesses also need permanent on-site signage. (Claim: gbp-address-service-area; sources: google-gbp-representation-guidelines, google-gbp-service-areas.)
 
 A rented mailing or virtual-office address where the business does not operate is ineligible; a coworking storefront requires permanent signage, customer reception, and the business's own staff during stated hours. (Claim: gbp-virtual-office-coworking; sources: google-gbp-representation-guidelines.)
 
 A Business Profile should use the real-world name and the fewest accurate categories needed to describe its core business; fixed category quotas are not official doctrine. (Claim: gbp-name-and-categories; sources: google-gbp-representation-guidelines, google-gbp-categories.)
 
-Verification evidence must truthfully demonstrate business location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
+Verification must demonstrate the business's location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
 
-Google Maps and Business Profile reviews prohibit incentives for posting, revising, or removing reviews, even when disclosed. Fake, gated, quota-driven, conflict-of-interest, selectively positive, or wording-manipulated reviews are prohibited. (Claim: review-manipulation-prohibited; sources: google-maps-prohibited-content, google-maps-ugc-policy, google-gbp-get-reviews.)
+Google Maps and Business Profile reviews prohibit incentives for posting, changing, or removing reviews; the policies name no exception for disclosed incentives. Fake, selectively solicited (gated), quota-driven, conflict-of-interest, or wording-manipulated reviews are prohibited. (Claim: review-manipulation-prohibited; sources: google-maps-prohibited-content, google-maps-ugc-policy, google-gbp-get-reviews.)
 
 The My Business Q&A API was discontinued on 2025-11-03, but that does not establish a universal sunset of consumer place Q&A or prove Ask Maps replaced it everywhere. (Claim: qanda-api-sunset-manual-contested; sources: google-gbp-qanda-api-changelog.)
 

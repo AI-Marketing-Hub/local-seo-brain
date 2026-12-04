@@ -39,7 +39,7 @@ Result: An eligibility and representation checklist scoped to that business, wit
 
 Google publicly frames local results using relevance, distance, and prominence/popularity; these are not an exhaustive public formula. (Claim: local-ranking-factors; sources: google-local-ranking.)
 
-A service-area business that does not serve customers at its address should remove or hide that address; storefront eligibility requires a real customer-facing location. (Claim: gbp-address-service-area; sources: google-gbp-representation-guidelines, google-gbp-service-areas.)
+A service-area business that does not serve customers at its address should remove or hide that address. A business may show its address only where it serves customers in person; hybrid businesses also need permanent on-site signage. (Claim: gbp-address-service-area; sources: google-gbp-representation-guidelines, google-gbp-service-areas.)
 
 A rented mailing or virtual-office address where the business does not operate is ineligible; a coworking storefront requires permanent signage, customer reception, and the business's own staff during stated hours. (Claim: gbp-virtual-office-coworking; sources: google-gbp-representation-guidelines.)
 

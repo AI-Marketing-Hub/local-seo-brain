@@ -37,7 +37,7 @@ Result: A non-sensitive preparation checklist and owner questions, with no stage
 
 ## Evidence and limits
 
-Verification evidence must truthfully demonstrate business location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
+Verification must demonstrate the business's location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
 
 ## Related
 

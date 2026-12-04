@@ -97,7 +97,7 @@ Core Web Vitals are used within page-experience systems, but passing them does n
 
 ## eea-local-business-search-units
 
-Google aggregator and supplier units support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator unit.
+Google aggregator and supplier features (formerly units) support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator feature. Since 2026-12-04 both can appear in AI Mode and AI Overviews for EEA users when the site stays included in Search generative AI features; South Africa coverage is limited to hotels and flights.
 
 - Assessment: accepted
 - Confidence: EVIDENCE-BASED
@@ -157,7 +157,7 @@ FAQ rich results stopped appearing in Google Search as of 2026-05-07; FAQ markup
 
 ## gbp-address-service-area
 
-A service-area business that does not serve customers at its address should remove or hide that address; storefront eligibility requires a real customer-facing location.
+A service-area business that does not serve customers at its address should remove or hide that address. A business may show its address only where it serves customers in person; hybrid businesses also need permanent on-site signage.
 
 - Assessment: accepted
 - Confidence: EVIDENCE-BASED
@@ -229,7 +229,7 @@ Business Profile information should accurately represent real operations. Descri
 
 ## gbp-verification-authenticity
 
-Verification evidence must truthfully demonstrate business location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces.
+Verification must demonstrate the business's location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces.
 
 - Assessment: accepted
 - Confidence: EVIDENCE-BASED
@@ -301,7 +301,7 @@ Original licensed seed bytes remain immutable provenance in .raw. Working notes 
 
 ## link-schemes-prohibited
 
-PBNs, paid ranking links without qualification, optimized forum/comment links, and link networks created primarily to manipulate ranking violate Google's spam policies.
+Links created primarily to manipulate search rankings violate Google's spam policies, including paid links without qualification, excessive link exchanges, automated link programs, and forum or comment links with optimized anchors. The policy does not name private blog networks or link networks, but they fall under this definition when built to manipulate ranking.
 
 - Assessment: accepted
 - Confidence: EVIDENCE-BASED
@@ -505,7 +505,7 @@ A causal Yelp study found a 5–9% revenue effect from a one-star increase for i
 
 ## review-manipulation-prohibited
 
-Google Maps and Business Profile reviews prohibit incentives for posting, revising, or removing reviews, even when disclosed. Fake, gated, quota-driven, conflict-of-interest, selectively positive, or wording-manipulated reviews are prohibited.
+Google Maps and Business Profile reviews prohibit incentives for posting, changing, or removing reviews; the policies name no exception for disclosed incentives. Fake, selectively solicited (gated), quota-driven, conflict-of-interest, or wording-manipulated reviews are prohibited.
 
 - Assessment: accepted
 - Confidence: EVIDENCE-BASED

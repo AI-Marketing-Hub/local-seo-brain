@@ -39,7 +39,7 @@ Result: A statement/source/locator map and useful qualified links, rejecting irr
 
 Google documents no magical ideal internal or external link count; links should be useful, contextual, crawlable, and appropriately qualified. (Claim: no-universal-link-count; sources: google-link-best-practices, google-seo-starter-guide.)
 
-PBNs, paid ranking links without qualification, optimized forum/comment links, and link networks created primarily to manipulate ranking violate Google's spam policies. (Claim: link-schemes-prohibited; sources: google-search-spam-policies, google-link-best-practices.)
+Links created primarily to manipulate search rankings violate Google's spam policies, including paid links without qualification, excessive link exchanges, automated link programs, and forum or comment links with optimized anchors. The policy does not name private blog networks or link networks, but they fall under this definition when built to manipulate ranking. (Claim: link-schemes-prohibited; sources: google-search-spam-policies, google-link-best-practices.)
 
 ## Related
 

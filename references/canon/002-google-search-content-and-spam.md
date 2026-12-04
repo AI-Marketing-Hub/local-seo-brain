@@ -12,7 +12,7 @@ source_ids: [google-helpful-content, google-search-spam-policies, google-link-be
 
 Google documents people-first usefulness rather than a universal word count, keyword density, page count, publication cadence, or fixed link count. Links should be crawlable, contextual, useful, and appropriately qualified.
 
-Hidden text used to manipulate ranking, doorway or scaled low-value pages, PBNs, paid ranking links without qualification, and optimized forum/comment links violate Search spam policy. Ordinary user-facing accordions are not automatically hidden-text abuse.
+Hidden text used to manipulate ranking, doorway or scaled low-value pages, links built primarily to manipulate ranking (which covers PBNs and link networks, though the policy does not name them), paid ranking links without qualification, and optimized forum/comment links violate Search spam policy. Ordinary user-facing accordions are not automatically hidden-text abuse.
 
 This is a paraphrase of the official sources identified above. The exact URLs, dates, locators, and claim relationships are in the canonical ledgers.
 

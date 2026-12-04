@@ -628,7 +628,7 @@
       "previous_verified_at": "2026-10-15",
       "result": "unchanged",
       "inspected_url": "https://www.justice.gov/d9/2023-10/417254.pdf",
-      "locator": "PDF pp. 44–47; aggregated interaction evidence and NavBoost",
+      "locator": "PDF pp. 44–48; aggregated interaction evidence and NavBoost",
       "scope": "global; claim-bearing passages, not a whole-page byte comparison",
       "notes": "PDF reachable (8.3 MB), title 'Direct Testimony of Prof. Michael D. Whinston, U.S., et al. v. Google LLC, October 16, 2023'. Extracted PDF pages 45-48: 'User interaction data is the source of Google's \"magic\"'; scale slides; p.48 'Google's NavBoost relies on user data...' quoting 'Navboost is the original click exploitation system and still the most potent.' Locator offset: NavBoost slide is PDF page 48 (pp. 44-47 cover query-scale and interaction-data slides)."
     },

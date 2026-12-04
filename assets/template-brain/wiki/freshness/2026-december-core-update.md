@@ -22,7 +22,7 @@ Aggregated interaction data has been described in primary trial evidence, but th
 
 ## Regional Search boundaries
 
-Google aggregator and supplier units support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator unit. (Claim: eea-local-business-search-units; sources: google-search-aggregator-unit, google-search-supplier-unit.)
+Google aggregator and supplier features (formerly units) support EEA local-business queries. Aggregators require approved vertical-search-service status and data integration. Suppliers are direct providers serving EEA users and appear only alongside an aggregator feature. Since 2026-12-04 both can appear in AI Mode and AI Overviews for EEA users when the site stays included in Search generative AI features; South Africa coverage is limited to hotels and flights. (Claim: eea-local-business-search-units; sources: google-search-aggregator-unit, google-search-supplier-unit.)
 
 From 2026-08-30, site-reputation-policy manual-action effects differ by searcher location. Outside the EEA the affected portion can be directly impacted; inside the EEA that manual-action impact does not apply, though the portion may be separated and ranked independently. (Claim: eea-site-reputation-enforcement; sources: google-site-reputation-eea-update-2026, google-search-spam-policies.)
 

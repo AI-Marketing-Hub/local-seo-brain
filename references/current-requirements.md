@@ -46,7 +46,7 @@ This is the operating doctrine distilled from the canonical source and claim led
 - Descriptions, services, and hours must reflect confirmed business operations. Claim: gbp-truthful-fields.
 
 - Review markup in Google Search prohibits fake and undisclosed incentivized reviews. Any benefit requires clear, prominent disclosure. Maps separately prohibits incentives themselves, including disclosed incentives. Sources: google-review-snippet, google-maps-prohibited-content. Claim: review-markup-incentive-disclosure.
-- EEA local-business aggregator and supplier units have region-specific participation requirements. Supplier units appear alongside aggregator units; these are not universal Map Pack rules. Claim: eea-local-business-search-units.
+- EEA local-business aggregator and supplier features (formerly units) have region-specific participation requirements and can also appear in AI Mode and AI Overviews for EEA users. Supplier features appear alongside aggregator features; these are not universal Map Pack rules. Claim: eea-local-business-search-units.
 - Site-reputation manual-action effects differ inside and outside the EEA from 2026-08-30. This is an enforcement distinction, not permission to create spam. Claim: eea-site-reputation-enforcement.
 - AI-assisted content needs original user value and human verification of content and metadata. Claim: generative-ai-content-quality.
 - My Business API v4.9 documents reviewReplyUrl retrieval from 2026-07-24 and food-menu GLUTEN_FREE / DAIRY_FREE values from 2026-10-09. These are documented API capabilities, not Local SEO Brain integrations. Claims: gbp-api-review-reply-url, gbp-api-food-menu-dietary-restrictions.

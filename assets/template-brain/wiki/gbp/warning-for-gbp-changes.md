@@ -39,7 +39,7 @@ Result: A reviewable change request identifying scope, risk, verification uncert
 
 Local SEO Brain is advisory: any account control or third-party mutation requires explicit owner approval, scoped execution, and a rollback path. (Claim: product-account-mutations-require-approval; sources: local-seo-brain-product-contract.)
 
-Verification evidence must truthfully demonstrate business location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
+Verification must demonstrate the business's location, existence, and management. Video verification must be captured live, unique and unedited, and exclude sensitive information and other people’s faces. (Claim: gbp-verification-authenticity; sources: google-gbp-verification, google-gbp-video-verification.)
 
 ## Related
 
