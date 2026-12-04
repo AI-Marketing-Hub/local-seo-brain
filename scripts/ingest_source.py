@@ -45,7 +45,7 @@ def main() -> int:
             print(f"DRY-RUN: would ingest {source} as {raw.relative_to(vault)} and {note.relative_to(vault)}")
             return 0
         raw_dir.mkdir(parents=True, exist_ok=True)
-        install_immutable_raw(source, raw, digest)
+        install_immutable_raw(source, raw, digest, vault=vault)
         update_raw_manifest(vault, raw_path=raw, digest=digest, kind="manual", as_of=today, client=client)
         summary = summarize(raw)
         write_text(note, f"""---
