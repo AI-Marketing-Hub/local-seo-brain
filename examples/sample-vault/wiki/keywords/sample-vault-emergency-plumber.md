@@ -8,8 +8,8 @@ min_rank: 2
 max_rank: 7
 top3_share: 0.500
 grid_points: 4
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "observed"
 tags: ["type/keyword-scan", "domain/geogrid"]
 ---
@@ -30,7 +30,7 @@ changes by themselves. Compare like-for-like scans before proposing an action.
 
 ## Source
 
-[[geogrid-scan-sample-vault-2026-10-15-ac73cd2ed9e7]]
+[[geogrid-scan-sample-vault-2026-12-04-ac73cd2ed9e7]]
 
 ## Related
 

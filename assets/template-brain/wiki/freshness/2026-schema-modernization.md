@@ -6,8 +6,8 @@ updated: "2026-10-15"
 status: "active"
 tags: ["type/knowledge", "domain/local-seo", "evidence/reviewed"]
 claim_ids: ["structured-data-formats", "structured-data-no-guarantee", "structured-data-vocabulary-distinction", "own-business-review-markup-ineligible", "review-markup-incentive-disclosure", "faq-rich-results-ended"]
-verified_at: "2026-10-15"
-refresh_due: "2026-10-22"
+verified_at: "2026-12-04"
+refresh_due: "2026-12-11"
 ---
 
 # Current Structured Data Boundaries

@@ -3,14 +3,14 @@ type: "knowledge"
 title: "GBP Verification"
 folder: "gbp"
 created: "2026-10-15"
-updated: "2026-10-15"
+updated: "2026-12-04"
 status: "active"
 tags: ["type/knowledge", "domain/gbp", "evidence/accepted"]
 claim_ids: ["gbp-verification-authenticity", "operator-evidence-review"]
 assessment: "accepted"
 confidence: "EVIDENCE-BASED"
-verified_at: "2026-10-15"
-refresh_due: "2026-11-14"
+verified_at: "2026-12-04"
+refresh_due: "2027-01-03"
 seed_source: ".raw/source-material/LOCAL-seo-Knowledge-Base.md"
 seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b161"
 ---
@@ -21,8 +21,8 @@ seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b
 
 - Assessment: **accepted**
 - Confidence: **EVIDENCE-BASED**
-- Verified: **2026-10-15**
-- Refresh due: **2026-11-14**
+- Verified: **2026-12-04**
+- Refresh due: **2027-01-03**
 - Claim IDs: gbp-verification-authenticity, operator-evidence-review
 
 ## Working guidance

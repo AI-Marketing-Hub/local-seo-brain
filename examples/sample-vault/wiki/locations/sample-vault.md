@@ -3,8 +3,8 @@ type: "location"
 title: "Sample Vault"
 location_slug: "sample-vault"
 client: "sample-vault"
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "active"
 tags: ["type/location", "domain/gbp"]
 ---
@@ -29,7 +29,7 @@ tags: ["type/location", "domain/gbp"]
 
 ## Sources
 
-- [[gbp-export-sample-vault-2026-10-15-7998909694aa]] - first GBP export (2026-10-15)
+- [[gbp-export-sample-vault-2026-12-04-7998909694aa]] - first GBP export (2026-12-04)
 
 ## Audits
 
@@ -39,7 +39,7 @@ tags: ["type/location", "domain/gbp"]
 
 ## Timeline
 
-- 2026-10-15 - GBP export ingested → [[gbp-export-sample-vault-2026-10-15-7998909694aa]] (sha256:79989096)
+- 2026-12-04 - GBP export ingested → [[gbp-export-sample-vault-2026-12-04-7998909694aa]] (sha256:79989096)
 
 ## Related
 

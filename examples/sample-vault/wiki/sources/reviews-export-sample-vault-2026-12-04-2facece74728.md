@@ -1,23 +1,23 @@
 ---
 type: "source"
-title: "Reviews Export (2026-10-15)"
-created: "2026-10-15"
-updated: "2026-10-15"
+title: "Reviews Export (2026-12-04)"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "imported"
 tags: ["type/source", "domain/reviews", "provenance/raw"]
 source_kind: "review-export"
-source_path: ".raw/clients/sample-vault/reviews/2026-10-15-2facece74728-sample-reviews.json"
+source_path: ".raw/clients/sample-vault/reviews/2026-12-04-2facece74728-sample-reviews.json"
 source_hash: "sha256:2facece74728b252eaf1e4f006a8b123519dc24ad5ed5a874c0ac556163eaf59"
 location: "sample-vault"
 ---
 
-# Reviews Export (2026-10-15)
+# Reviews Export (2026-12-04)
 
 ## Source
 
-- Path: `.raw/clients/sample-vault/reviews/2026-10-15-2facece74728-sample-reviews.json`
+- Path: `.raw/clients/sample-vault/reviews/2026-12-04-2facece74728-sample-reviews.json`
 - SHA-256: `2facece74728b252eaf1e4f006a8b123519dc24ad5ed5a874c0ac556163eaf59`
-- Retrieved: 2026-10-15
+- Retrieved: 2026-12-04
 
 ## Compiled Truth
 

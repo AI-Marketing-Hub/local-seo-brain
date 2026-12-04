@@ -1,8 +1,8 @@
 ---
 type: canon
 confidence: EVIDENCE-BASED
-verified_at: 2026-10-15
-refresh_due: 2026-11-14
+verified_at: 2026-12-04
+refresh_due: 2027-01-03
 source_ids: [google-gbp-representation-guidelines, google-gbp-service-areas, google-gbp-verification, google-gbp-video-verification]
 ---
 

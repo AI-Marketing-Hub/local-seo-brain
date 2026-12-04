@@ -6,8 +6,8 @@ updated: "2026-10-15"
 status: "active"
 tags: ["type/knowledge", "domain/local-seo", "evidence/reviewed"]
 claim_ids: ["gbp-address-service-area", "gbp-virtual-office-coworking", "gbp-name-and-categories", "gbp-verification-authenticity", "review-manipulation-prohibited", "qanda-api-sunset-manual-contested", "ask-maps-scope", "gbp-api-review-reply-url", "gbp-api-food-menu-dietary-restrictions"]
-verified_at: "2026-10-15"
-refresh_due: "2026-10-29"
+verified_at: "2026-12-04"
+refresh_due: "2026-12-18"
 ---
 
 # 2026 Google Business Profile State

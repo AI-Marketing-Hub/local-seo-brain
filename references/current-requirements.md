@@ -50,7 +50,7 @@ This is the operating doctrine distilled from the canonical source and claim led
 - Site-reputation manual-action effects differ inside and outside the EEA from 2026-08-30. This is an enforcement distinction, not permission to create spam. Claim: eea-site-reputation-enforcement.
 - AI-assisted content needs original user value and human verification of content and metadata. Claim: generative-ai-content-quality.
 - My Business API v4.9 documents reviewReplyUrl retrieval from 2026-07-24 and food-menu GLUTEN_FREE / DAIRY_FREE values from 2026-10-09. These are documented API capabilities, not Local SEO Brain integrations. Claims: gbp-api-review-reply-url, gbp-api-food-menu-dietary-restrictions.
-- The official ranking history includes August and September 2026 spam updates. Dates establish events, not a site's ranking cause. Claim: search-update-events.
+- The official ranking history includes August and September 2026 spam updates, the November 2026 core update, and the December 2026 core update (started 2026-11-24). Dates establish events, not a site's ranking cause. Claim: search-update-events.
 - Operators separate observed facts, hypotheses, missing inputs, and proposed changes in a source-cited Draft. Claim: operator-evidence-review.
 
 ## Refresh triggers

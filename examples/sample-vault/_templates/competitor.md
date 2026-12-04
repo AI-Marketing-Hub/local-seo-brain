@@ -5,8 +5,8 @@ competitor_slug: "{{slug}}"
 location: "{{location}}"
 gbp_url: ""
 website: ""
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "active"
 ---
 
@@ -68,7 +68,7 @@ Competitor profile in the Map Pack for [[{{location}}]].
 
 ## Timeline
 
-- 2026-10-15 - Competitor note created.
+- 2026-12-04 - Competitor note created.
 
 ## Related
 

@@ -6,8 +6,8 @@ updated: "2026-10-15"
 status: "active"
 tags: ["type/dashboard", "domain/local-seo", "evidence/reviewed"]
 claim_ids: ["operator-evidence-review", "product-no-fabricated-metrics"]
-verified_at: "2026-10-15"
-refresh_due: "2026-11-14"
+verified_at: "2026-12-04"
+refresh_due: "2027-01-03"
 ---
 
 # Dashboard

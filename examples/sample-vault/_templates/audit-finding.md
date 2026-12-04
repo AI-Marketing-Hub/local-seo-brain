@@ -5,8 +5,8 @@ location: "{{location}}"
 phase: "property | gbp | backlinks | llm-seo"
 severity: "blocker | high | medium | low"
 status: "open | accepted | shipped | wontfix"
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 ---
 
 # {{title}}
@@ -49,7 +49,7 @@ What could go wrong, and how to undo if it does.
 
 ## Timeline
 
-- 2026-10-15 - Finding documented.
+- 2026-12-04 - Finding documented.
 
 ## Related
 

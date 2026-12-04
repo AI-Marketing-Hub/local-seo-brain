@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-15T00:00:00Z",
+  "generated_at": "2026-12-04T00:00:00Z",
   "schema": "claude-obsidian.source-ledger.v1",
   "sources": {
     "src-052cb01b9917db050bcf": {
@@ -17,8 +17,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-22",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-11",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Search Status Dashboard"
@@ -38,8 +38,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Review Snippet (Review, AggregateRating) Structured Data"
@@ -59,8 +59,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "A Guide to Google Search Ranking Systems"
@@ -80,8 +80,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Maps User-Generated Content Policy"
@@ -101,32 +101,32 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Tips to Improve Your Local Ranking on Google"
     },
-    "src-12914ea1db52b1af21a1": {
+    "src-1b5c5c6610348c9cb734": {
       "authority": "official",
-      "canonical_id": "google-search-supplier-unit",
-      "canonical_locator": "Direct-provider eligibility; crawling; only alongside aggregator units",
+      "canonical_id": "google-ai-features",
+      "canonical_locator": "How to appear in AI features; technical requirements; SEO best practices",
       "content_kind": "webpage",
       "content_sha256": null,
       "independence_key": "google-search-central",
       "ingested_at": null,
       "origin": {
         "kind": "url",
-        "locator": "https://developers.google.com/search/docs/appearance/supplier-unit"
+        "locator": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       },
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
-      "title": "Supplier unit in Google Search"
+      "title": "Google's Guide to Optimizing for Generative AI Features on Google Search"
     },
     "src-1d92a6be27947825c5f2": {
       "authority": "official",
@@ -143,8 +143,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Data Anomalies in Search Console"
@@ -164,8 +164,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "SEO Link Best Practices for Google"
@@ -185,8 +185,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Creating Helpful, Reliable, People-First Content"
@@ -206,8 +206,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Understanding Google Page Experience"
@@ -227,8 +227,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Business Profile Photos and Videos Policy and Posts Content Policy"
@@ -248,8 +248,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Tips to Get More Google Reviews"
@@ -269,8 +269,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Places API Release Notes"
@@ -290,8 +290,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "LocalBusiness"
@@ -311,8 +311,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "CIPA DC-008-Translation-2026 — Exif Version 3.1"
@@ -332,8 +332,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-29",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-18",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Business Profile APIs"
@@ -353,8 +353,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-22",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-11",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Search Documentation Updates"
@@ -374,8 +374,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Business Eligibility and Ownership Guidelines"
@@ -395,11 +395,32 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Introducing Search Generative AI Performance Reports in Search Console"
+    },
+    "src-451a1481fc6eb9d4710b": {
+      "authority": "official",
+      "canonical_id": "google-search-supplier-unit",
+      "canonical_locator": "Direct-provider eligibility; crawling; only alongside aggregator units",
+      "content_kind": "webpage",
+      "content_sha256": null,
+      "independence_key": "google-search-central",
+      "ingested_at": null,
+      "origin": {
+        "kind": "url",
+        "locator": "https://developers.google.com/search/docs/appearance/supplier-feature"
+      },
+      "pages": [
+        "wiki/sources/research-pack-2026-local-seo.md"
+      ],
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Supplier feature in Google Search"
     },
     "src-4af7141858da367726e7": {
       "authority": "primary",
@@ -416,8 +437,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Users Are Less Likely to Click on Links When an AI Summary Appears in the Results"
@@ -425,7 +446,7 @@
     "src-4c569690596b83d05e18": {
       "authority": "primary",
       "canonical_id": "geo-kdd-2024",
-      "canonical_locator": "Abstract and contribution summary",
+      "canonical_locator": "Abstract and contribution summary; verified via the arXiv author copy (2311.09735v3) because ACM returned HTTP 403",
       "content_kind": "webpage",
       "content_sha256": null,
       "independence_key": "geo-bench-kdd-2024",
@@ -437,8 +458,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "GEO: Generative Engine Optimization"
@@ -458,8 +479,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-29",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-18",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Q&A API"
@@ -479,8 +500,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Update to the Site Reputation Policy"
@@ -500,8 +521,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Manage Your Business Category"
@@ -521,8 +542,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Create and Manage Posts on Your Business Profile"
@@ -542,8 +563,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "How Your Content Is Used"
@@ -563,8 +584,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Spam Policies for Google Web Search"
@@ -584,8 +605,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Direct Testimony of Prof. Michael D. Whinston, U.S., et al. v. Google LLC"
@@ -605,8 +626,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Verify Your Business with a Video Recording"
@@ -626,8 +647,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Overview of Google Business Profile Policies"
@@ -647,8 +668,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "What Web Creators Should Know About Our March 2024 Core Update and New Spam Policies"
@@ -668,8 +689,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Manage Your Service Areas for Service Area and Hybrid Businesses"
@@ -689,8 +710,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-29",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-18",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Business Profile APIs REST Reference"
@@ -710,8 +731,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Image SEO Best Practices"
@@ -731,8 +752,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Prohibited and Restricted Content"
@@ -752,8 +773,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Schema Markup Validator"
@@ -773,8 +794,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Image Metadata in Google Images"
@@ -794,8 +815,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "How We’re Reimagining Maps with Gemini"
@@ -815,8 +836,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Verify Your Business on Google"
@@ -836,8 +857,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "A New Resource for Optimizing Your Content for Google's AI Experiences"
@@ -857,8 +878,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Updating Our Site Reputation Abuse Policy"
@@ -878,8 +899,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Maps Platform Terms of Service"
@@ -899,8 +920,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-29",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-18",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Business Profile APIs FAQ"
@@ -920,8 +941,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "From Citation Selection to Citation Absorption: A Measurement Framework for Generative Engine Optimization Across AI Search Platforms"
@@ -941,8 +962,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Aggregator unit in Google Search"
@@ -962,11 +983,32 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Changes to Google Business Profile Chat and Call History"
+    },
+    "src-98de39b894eddcb10bc3": {
+      "authority": "primary",
+      "canonical_id": "hbs-yelp-revenue-study",
+      "canonical_locator": "Abstract; data and identification: Seattle restaurant revenues 2003-2009 and rounded Yelp star thresholds",
+      "content_kind": "webpage",
+      "content_sha256": null,
+      "independence_key": "luca-yelp-wp-12-016",
+      "ingested_at": null,
+      "origin": {
+        "kind": "url",
+        "locator": "https://www.hbs.edu/ris/Publication%20Files/12-016_a7e4a5a2-03f9-490d-b093-8f951238dba2.pdf"
+      },
+      "pages": [
+        "wiki/sources/research-pack-2026-local-seo.md"
+      ],
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Reviews, Reputation, and Revenue: The Case of Yelp.com"
     },
     "src-99b3bb9aec22c3509b7a": {
       "authority": "official",
@@ -983,32 +1025,11 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Search Generative AI Control"
-    },
-    "src-9ae2c6897efc9367cc08": {
-      "authority": "primary",
-      "canonical_id": "hbs-yelp-revenue-study",
-      "canonical_locator": "Abstract; data and identification: Seattle restaurant revenues 2003-2009 and rounded Yelp star thresholds",
-      "content_kind": "webpage",
-      "content_sha256": null,
-      "independence_key": "luca-yelp-wp-12-016",
-      "ingested_at": null,
-      "origin": {
-        "kind": "url",
-        "locator": "https://www.hbs.edu/ris/download.aspx?name=12-016.pdf"
-      },
-      "pages": [
-        "wiki/sources/research-pack-2026-local-seo.md"
-      ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
-      "review_status": "active",
-      "supersedes": null,
-      "title": "Reviews, Reputation, and Revenue: The Case of Yelp.com"
     },
     "src-a313ffd5fd512bc33340": {
       "authority": "official",
@@ -1025,8 +1046,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-10-29",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2026-12-18",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Change Log"
@@ -1046,8 +1067,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Report Inappropriate Reviews on Your Business Profile"
@@ -1067,8 +1088,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Core Web Vitals and Search Results"
@@ -1088,32 +1109,32 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Business Profile Restrictions for Policy Violations"
     },
-    "src-b14bb73560495d988f6f": {
+    "src-aebfa310c72337f753e1": {
       "authority": "official",
-      "canonical_id": "google-ai-features",
-      "canonical_locator": "How to appear in AI features; technical requirements; SEO best practices",
+      "canonical_id": "google-core-updates",
+      "canonical_locator": "Assessing a drop in position; self-assessment guidance",
       "content_kind": "webpage",
       "content_sha256": null,
       "independence_key": "google-search-central",
       "ingested_at": null,
       "origin": {
         "kind": "url",
-        "locator": "https://developers.google.com/search/docs/appearance/ai-features"
+        "locator": "https://developers.google.com/search/docs/ranking/core-updates"
       },
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
-      "title": "AI Features and Your Website"
+      "title": "Google Search Core Updates and Your Website"
     },
     "src-b2cf78baa6ffb866b267": {
       "authority": "official",
@@ -1130,8 +1151,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "SEO Starter Guide: The Basics"
@@ -1151,9 +1172,9 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
-      "review_status": "active",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
+      "review_status": "superseded",
       "supersedes": null,
       "title": "Succeeding in AI Search"
     },
@@ -1172,8 +1193,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Rich Results Test"
@@ -1193,8 +1214,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Local Business (LocalBusiness) Structured Data"
@@ -1214,8 +1235,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Intro to How Structured Data Markup Works"
@@ -1235,8 +1256,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Google Search Essentials (formerly Webmaster Guidelines)"
@@ -1256,8 +1277,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Manage Customer Reviews"
@@ -1277,8 +1298,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Guidelines for Representing Your Business on Google"
@@ -1298,8 +1319,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Places API Policies"
@@ -1319,8 +1340,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Generative AI Performance Report (Search)"
@@ -1340,8 +1361,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "June 2026 Spam Update"
@@ -1361,8 +1382,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Local SEO Brain Product Boundaries"
@@ -1382,32 +1403,11 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
-      "title": "AI Overviews Reduce Clicks by 34.5%"
-    },
-    "src-f9c333dc17a641100944": {
-      "authority": "official",
-      "canonical_id": "google-core-updates",
-      "canonical_locator": "Assessing a drop in position; self-assessment guidance",
-      "content_kind": "webpage",
-      "content_sha256": null,
-      "independence_key": "google-search-central",
-      "ingested_at": null,
-      "origin": {
-        "kind": "url",
-        "locator": "https://developers.google.com/search/docs/appearance/core-updates"
-      },
-      "pages": [
-        "wiki/sources/research-pack-2026-local-seo.md"
-      ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
-      "review_status": "active",
-      "supersedes": null,
-      "title": "Google Search Core Updates and Your Website"
+      "title": "Update: AI Overviews Reduce Clicks by 58%"
     },
     "src-fb8f80a7233d83f37ebe": {
       "authority": "official",
@@ -1424,8 +1424,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Using generative AI content"
@@ -1445,8 +1445,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "Missing or Delayed Reviews"
@@ -1466,8 +1466,8 @@
       "pages": [
         "wiki/sources/research-pack-2026-local-seo.md"
       ],
-      "refresh_due": "2026-11-14",
-      "retrieved_at": "2026-10-15",
+      "refresh_due": "2027-01-03",
+      "retrieved_at": "2026-12-04",
       "review_status": "active",
       "supersedes": null,
       "title": "General Structured Data Guidelines"

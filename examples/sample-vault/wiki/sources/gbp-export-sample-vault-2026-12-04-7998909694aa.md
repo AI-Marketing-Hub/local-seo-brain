@@ -1,23 +1,23 @@
 ---
 type: "source"
-title: "GBP Export - sample-vault - 2026-10-15"
-created: "2026-10-15"
-updated: "2026-10-15"
+title: "GBP Export - sample-vault - 2026-12-04"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "imported"
 tags: ["type/source", "domain/gbp", "provenance/raw"]
 source_kind: "gbp-csv-export"
-source_path: ".raw/clients/sample-vault/gbp/2026-10-15-7998909694aa-sample-gbp.csv"
+source_path: ".raw/clients/sample-vault/gbp/2026-12-04-7998909694aa-sample-gbp.csv"
 source_hash: "sha256:7998909694aab450b69b8c673170e8e46c5c356919e29d8202ead4b00a061f30"
 location: "sample-vault"
 ---
 
-# GBP Export - sample-vault - 2026-10-15
+# GBP Export - sample-vault - 2026-12-04
 
 ## Source
 
-- Path: `.raw/clients/sample-vault/gbp/2026-10-15-7998909694aa-sample-gbp.csv`
+- Path: `.raw/clients/sample-vault/gbp/2026-12-04-7998909694aa-sample-gbp.csv`
 - SHA-256: `7998909694aab450b69b8c673170e8e46c5c356919e29d8202ead4b00a061f30`
-- Retrieved: 2026-10-15
+- Retrieved: 2026-12-04
 - Kind: Google Business Profile CSV export (Insights or Performance)
 
 ## Compiled Truth

@@ -3,14 +3,14 @@ type: "knowledge"
 title: "Schema Explanation"
 folder: "frameworks"
 created: "2026-10-15"
-updated: "2026-10-15"
+updated: "2026-12-04"
 status: "active"
 tags: ["type/knowledge", "domain/frameworks", "evidence/accepted"]
 claim_ids: ["structured-data-formats", "structured-data-no-guarantee", "structured-data-vocabulary-distinction", "own-business-review-markup-ineligible", "operator-evidence-review", "review-markup-incentive-disclosure"]
 assessment: "accepted"
 confidence: "EVIDENCE-BASED"
-verified_at: "2026-10-15"
-refresh_due: "2026-11-14"
+verified_at: "2026-12-04"
+refresh_due: "2027-01-03"
 seed_source: ".raw/source-material/LOCAL-seo-Knowledge-Base.md"
 seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b161"
 ---
@@ -21,8 +21,8 @@ seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b
 
 - Assessment: **accepted**
 - Confidence: **EVIDENCE-BASED**
-- Verified: **2026-10-15**
-- Refresh due: **2026-11-14**
+- Verified: **2026-12-04**
+- Refresh due: **2027-01-03**
 - Claim IDs: structured-data-formats, structured-data-no-guarantee, structured-data-vocabulary-distinction, own-business-review-markup-ineligible, operator-evidence-review, review-markup-incentive-disclosure
 
 ## Working guidance

@@ -1,23 +1,23 @@
 ---
 type: "source"
-title: "Geo-grid Scan (2026-10-15)"
-created: "2026-10-15"
-updated: "2026-10-15"
+title: "Geo-grid Scan (2026-12-04)"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "imported"
 tags: ["type/source", "domain/geogrid", "provenance/raw"]
 source_kind: "geogrid-csv"
-source_path: ".raw/clients/sample-vault/geogrid/2026-10-15-ac73cd2ed9e7-sample-geogrid.csv"
+source_path: ".raw/clients/sample-vault/geogrid/2026-12-04-ac73cd2ed9e7-sample-geogrid.csv"
 source_hash: "sha256:ac73cd2ed9e70dbf1e2014a0607382c37694335967187874003e1e85de3d36e7"
 location: "sample-vault"
 ---
 
-# Geo-grid Scan (2026-10-15)
+# Geo-grid Scan (2026-12-04)
 
 ## Source
 
-- Path: `.raw/clients/sample-vault/geogrid/2026-10-15-ac73cd2ed9e7-sample-geogrid.csv`
+- Path: `.raw/clients/sample-vault/geogrid/2026-12-04-ac73cd2ed9e7-sample-geogrid.csv`
 - SHA-256: `ac73cd2ed9e70dbf1e2014a0607382c37694335967187874003e1e85de3d36e7`
-- Retrieved: 2026-10-15
+- Retrieved: 2026-12-04
 - Grid points: 12
 - Keywords: 3
 - Header: `keyword, rank, lat, lng`

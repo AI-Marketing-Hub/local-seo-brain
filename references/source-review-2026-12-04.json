@@ -1,0 +1,706 @@
+{
+  "schema": "local-seo-brain.source-review.v1",
+  "as_of": "2026-12-04",
+  "reviews": [
+    {
+      "source_id": "google-search-essentials",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/essentials",
+      "locator": "Technical requirements; spam policies; key best practices",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Last updated 2025-12-10 UTC' (same as ledger). Technical requirements, Spam policies, Key best practices sections all present; no substantive change seen."
+    },
+    {
+      "source_id": "google-search-ranking-systems",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+      "locator": "Link analysis systems and PageRank; retired systems",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Footer now 'Last updated 2026-12-01 UTC' (ledger 2025-12-10). Locator text same: 'We have various systems that understand how pages link to each other... Among these is PageRank... How PageRank works has evolved a lot since then, and it continues to be part of our core ranking systems.' Retired systems unchanged: Helpful content (core Mar 2024), Hummingbird (2013), Panda (core 2015), Penguin (core 2016). No link weights or formulas."
+    },
+    {
+      "source_id": "google-helpful-content",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "locator": "Expertise questions; Get to know E-E-A-T; Who, How, and Why; main content quality; no preferred word count",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Fetched 2026-12-04; no last-updated date shown in fetched text. 'Expertise questions' heading present; word-count self-check: '...Google has a preferred word count? (No, we don't.)'; 'While E-E-A-T itself isn't a specific ranking factor'; trust is the most important E-E-A-T component; Who/How/Why section: 'It's helpful to readers to know how a piece of content was produced', AI/automation disclosure questions; 'using generative AI to produce large amounts of text without manual oversight or curation represents little to no effort'; automation 'for the primary purpose of manipulating search rankings' violates spam policies (links to scaled-content policy); main content defined as 'any part of the web page that directly helps the page achieve its purpose'. Keyword density and publication cadence not mentioned."
+    },
+    {
+      "source_id": "google-core-updates",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/search/docs/ranking/core-updates",
+      "locator": "Assessing a drop in position; self-assessment guidance",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Old URL now redirects to /search/docs/ranking/core-updates (part of the new Ranking section added 2026-11-24). The page still has assessment/self-assessment guidance ('use Search Console to determine whether you need to make a change'; check 'if your site overall ... is delivering content that's helpful'), says core updates 'don't target specific sites or individual web pages', and points to the Search Status Dashboard for start/end dates. New on the page: a restaurant analogy, a step-by-step traffic-drop workflow (wait 'at least a full week' after the rollout), and a note that smaller core updates are not announced. The page says nothing about spam updates."
+    },
+    {
+      "source_id": "google-search-spam-policies",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "locator": "Scaled content abuse; hidden text and link abuse; link spam; doorway abuse",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2026-11-23 (was 2026-08-28). Per Search doc-updates log the 2026-11-23 change only added a back-button-hijacking FAQ under malicious practices. Scaled content abuse, hidden text ('Accordion or tabbed content ... don't violate our policies'), link spam, doorway ('pages targeted at specific regions or cities that funnel users to one page') and EEA site-reputation text (outside EEA 'may be subject to a manual action'; within EEA 'categorized as separate from the main domain but won't be subject to the impact of manual action ... rank independently') all present."
+    },
+    {
+      "source_id": "google-march-2024-core-spam",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "locator": "March 2024 core update and new spam policies announcement",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Post dated 2024-03-05; update notes 2024-04-26 (feedback form) and 2024-06-04 (coupon FAQ expansion). New spam policies still: expired domain abuse, scaled content abuse, site reputation abuse. No newer edits."
+    },
+    {
+      "source_id": "google-site-reputation-update",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse",
+      "locator": "Site reputation abuse policy update",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Post dated 2024-11-19; update notes 2024-12-06 (FAQs added) and 2025-01-21 (editorial wording change, no substantive policy change). Definition: 'publishing third-party pages on a site in an attempt to abuse search rankings'. Current wording lives in spam-policies page."
+    },
+    {
+      "source_id": "google-search-status-summary",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-22",
+      "result": "changed",
+      "inspected_url": "https://status.search.google.com/summary",
+      "locator": "Ranking update incident history",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Ranking history now lists: November 2026 core update (start 2026-11-10, 13 d 20 h, ended ~2026-11-24) and December 2026 core update (start 2026-11-24, status 'Information'/ongoing, no end shown). August 2026 spam update (2026-08-18, 2 d 16 h) and September 2026 spam update (2026-09-24, 13 d 16 h) still listed. Entries after 2026-10-22: November 2026 core update; December 2026 core update."
+    },
+    {
+      "source_id": "google-search-doc-updates",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-22",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/search/updates",
+      "locator": "Documentation change history",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "The FAQ entries are unchanged: 2026-05-08 'This feature will no longer appear in Google Search starting May 7, 2026'; 2026-06-15 'The FAQ rich result feature is no longer shown'. Relevant entries after 2026-10-22: 10-23 crawlable URL structure guidance (hyphens vs. underscores); 10-26 updated guidance on preventing user-generated spam; 11-09 aggregator and supplier units now support 'things to do' queries; 11-12 new page on identifying Google Search traffic via Referer; 11-23 FAQ added to the back-button-hijacking spam policy; 11-24 new Ranking section (ranking principles, staying informed about ranking updates, feedback); 11-24 new pages on generative-AI controls and on attribution and factuality in AI features; 12-01 tips for the new generative-AI reporting and Insights in Search Console; 12-01 googsrc=ai-uk URL parameter for UK clicks from AI features; 12-01 preferred sources renamed 'favorites'; 12-02 aggregator and supplier units expanded to South Africa; 12-02 AI features page merged into the AI optimization guide (old page redirects); 12-03 ecosystem carousel in AI Mode; 12-04 aggregator and supplier features in AI Mode and AI Overviews; 12-04 favorites button label options. Not local-SEO relevant: 11-18 book-actions Data Feed validation tool removed; 11-27 404 guidance; 11-27 sitemaps guidance."
+    },
+    {
+      "source_id": "google-ai-features",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "locator": "How to appear in AI features; technical requirements; SEO best practices",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "301 redirect to /search/docs/fundamentals/ai-optimization-guide ('Google's Guide to Optimizing for Generative AI Features on Google Search', last updated 2026-12-02). Doc-updates log 2026-12-02: 'Removed the AI features and your website page, which now redirects to the AI optimization guide.' The new guide says: 'You don't need to create new machine readable files, AI text files, markup, or Markdown...'; 'there's no special schema.org markup you need to add'. It also adds: 'In addition to the technical requirements for Search, a site must be included in Search generative AI features in Search Console to be eligible.'"
+    },
+    {
+      "source_id": "google-succeeding-ai-search",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search",
+      "locator": "Foundational SEO guidance for AI search experiences",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Post (2025-05-21) now carries banner: 'It's been a while since we published this blog post. Some of the information may be outdated ... For our latest guidance, check out' Google's guide to optimizing for generative AI features (Last updated 2026-12-02). New guide: 'there's no special schema.org markup you need to add'; 'You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search'. BUT it adds: 'In addition to the technical requirements for Search, a site must be included in Search generative AI features in Search Console to be eligible for display in generative AI features' (links support.google.com/webmasters/answer/16908024: Search generative AI control, rolled out to all sites 2026-08-31; 'Include' is the default; 'Exclude' removes the site from AI Overviews, AI Mode, Discover gen-AI features). Same requirement is now in developers.google.com/search/docs/appearance/ai-features."
+    },
+    {
+      "source_id": "google-ai-optimization-resource-2026",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing",
+      "locator": "May 2026 AI search resource announcement",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Blog post 2026-05-15 (John Mueller), no update notes. Announces guide 'Optimizing your website for generative AI features on Google Search' (local, shopping, image, video tips; AEO/GEO myths; early AI-agent guidance). Note: linked guide /search/docs/fundamentals/ai-optimization-guide shows 'Last updated 2026-12-02' - worth re-checking that doc separately."
+    },
+    {
+      "source_id": "google-gen-ai-report-launch",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+      "locator": "Announcement and staged rollout",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Post dated 2026-06-03; update note 'As of August 31, 2026, we've rolled out these insights to all websites worldwide.' Metric: impressions only ('How often URLs from your site appeared in generative AI features in Search and Discover'). Dimensions: pages, countries, devices (Search only), dates (hourly/daily/weekly/monthly). Covers 'AI Overviews and AI Mode, as well as generative AI features in Discover'. No clicks or queries."
+    },
+    {
+      "source_id": "google-gen-ai-performance-help",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://support.google.com/webmasters/answer/16984139",
+      "locator": "What's included; dimensions; data limitations",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "The page now says the report covers 'clicks and impressions' for AI Overviews and AI Mode, with metrics Clicks, Impressions and CTR, and dimensions Pages, Countries, Dates and Devices. Queries are not a metric or dimension. 'As of August 31, 2026, we've rolled out these insights to all properties worldwide.' The search-type filter offers Web: text-based and Web: multimodal (Lens). Separately, the docs changelog of 2026-12-01 added tips for the new generative-AI reporting and Insights."
+    },
+    {
+      "source_id": "google-gen-ai-control",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/webmasters/answer/16908024",
+      "locator": "Change your control; exclusion effects",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Title 'Search generative AI control'. 'As of August 31, 2026, we've rolled out this control to all websites worldwide.' Options: Include (default), Exclude, Inherit from parent. Exclusion covers AI Overviews, AI Mode and generative AI in Discover; 'Content from other sites will still be available'; not a ranking signal; does not affect training (Google-Extended). Related: the 2026-11-24 doc update added a new Search Central page, 'Control how your content is used for generative AI at Google'."
+    },
+    {
+      "source_id": "google-page-experience",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/page-experience",
+      "locator": "Page experience and relevance; Core Web Vitals",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Core Web Vitals are used by our ranking systems'; good scores 'doesn't guarantee that your pages will rank at the top'; Search 'always seeks to show the most relevant content, even if the page experience is sub-par.'"
+    },
+    {
+      "source_id": "google-core-web-vitals",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+      "locator": "LCP, INP, CLS and Search",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2025-12-10 (same as ledger). LCP within 2.5s, INP <200ms, CLS <0.1; 'This, along with other page experience aspects, aligns with what our core ranking systems seek to reward.'"
+    },
+    {
+      "source_id": "google-structured-data-guidelines",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "locator": "Format; content quality; completeness",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Three supported formats: 'JSON-LD (recommended)', 'Microdata', 'RDFa'. 'Google does not guarantee that your structured data will show up in search results'. Structured-data manual action 'doesn't affect how the page ranks in Google web search'. No AI-feature mention. No date visible in fetched text."
+    },
+    {
+      "source_id": "google-structured-data-intro",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "locator": "Supported formats",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Supported formats: JSON-LD (Recommended), Microdata, RDFa. 'all 3 formats are equally fine for Google, as long as the markup is valid'."
+    },
+    {
+      "source_id": "google-localbusiness-structured-data",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      "locator": "Guidelines; aggregateRating; review properties",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Google does not guarantee that features that consume structured data will show up in search results.' aggregateRating/review: 'only recommended for sites that capture reviews about other local businesses'; 'Follow the Review snippet guidelines'. Review snippet guidelines (updated 2026-09-08): 'If the entity that's being reviewed controls the reviews about itself, their pages that use LocalBusiness or any other type of Organization structured data are ineligible for star review feature'; 'Don't aggregate reviews or ratings from other websites.'"
+    },
+    {
+      "source_id": "google-review-snippet",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+      "locator": "LocalBusiness and Organization review guidelines",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Pages where 'the entity that's being reviewed controls the reviews about itself' are ineligible for star feature with LocalBusiness/Organization; 'Don't aggregate reviews or ratings from other websites'; 'Don't include fake or undisclosed incentivized reviews'; incentivized reviews must 'clearly and prominently disclose the incentivization'."
+    },
+    {
+      "source_id": "google-image-seo",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/google-images",
+      "locator": "Page context, alt text, speed, quality, image sitemaps",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2026-03-02 (same). Sections on landing-page context, filenames/titles/alt text, speed and quality, image sitemaps present. No mention of EXIF, IPTC or GPS as a ranking factor."
+    },
+    {
+      "source_id": "google-image-metadata",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata",
+      "locator": "IPTC rights fields and C2PA provenance",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "IPTC fields: Copyright Notice, Creator, Credit Line, Web Statement of Rights, Licensor URL (+ Digital Source Type). C2PA: Google may surface in 'About this image'; signer must use C2PA 2.1+ and certificate from C2PA Trust List CA. No mention of EXIF, GPS, geotagging, location or ranking."
+    },
+    {
+      "source_id": "google-link-best-practices",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+      "locator": "Internal links; external links; sponsored and UGC attributes",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'There's no magical ideal number of links a given page should contain.' Paid links should be qualified with sponsored or nofollow, and user-generated links with ugc or nofollow. The page links to the spam policies but does not itself describe link schemes."
+    },
+    {
+      "source_id": "google-seo-starter-guide",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "locator": "Influence your title links; Control your snippets; useful content; contextual links",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2026-12-01 (was 2025-12-10). Substance on the checked sections is the same: titles 'unique to the page, clear and concise'; snippet 'sourced from the actual content of the page... Occasionally... meta description'; 'no magical word count target'; 'PageRank is just one of those [ranking signals]'. The nav now includes a new Ranking section (added 2026-11-24)."
+    },
+    {
+      "source_id": "google-search-console-anomalies",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/webmasters/answer/6211453",
+      "locator": "May 7, 2026 rich result reporting change",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Entry 'May 7, 2026 and onwards': 'As of May 7, 2026, FAQ rich results are no longer appearing in Google Search.' Only newer entry: Nov 9-11, 2026 logging error decreasing impressions in the Generative AI performance report (data logging only)."
+    },
+    {
+      "source_id": "google-june-2026-spam-update",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://status.search.google.com/incidents/YUX1peHev5a4fkxLDiUQ",
+      "locator": "Incident details, June 24–26, 2026",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "24 Jun 2026 09:03 PDT: 'Released the June 2026 spam update, which applies globally and to all languages.' 26 Jun 2026 10:58 PDT: 'The rollout was complete as of June 26, 2026.'"
+    },
+    {
+      "source_id": "google-gbp-representation-guidelines",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/3038177",
+      "locator": "Business description; hours; name; categories; address; service-area businesses",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'If you're a service-area business, you should hide your business address from customers'; 'Create your Business Profile for your actual, real-world location'; P.O. boxes/remote mailboxes not acceptable; virtual offices ineligible; coworking only with clear signage, receiving customers during business hours, own staff; 'Your name should reflect your business's real-world name'; 'Choose the fewest number of categories it takes to describe your overall core business'; description/hours/special hours guidance; 'Reflect your business accurately'. Only date: ©2026."
+    },
+    {
+      "source_id": "google-gbp-eligibility-ownership",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/13763036",
+      "locator": "Eligible and ineligible businesses; authorized representatives",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Eligible: in-person contact during stated hours, with listed exceptions. Ineligible: rentals, for-sale properties, lead-gen, online-only, P.O. boxes, age-restricted service-area businesses. The authorized-representatives subsection (consent, no misleading claims, transfer ownership on request) is present."
+    },
+    {
+      "source_id": "google-gbp-service-areas",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/9157481",
+      "locator": "How service areas work; remove address when customers are not served there",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'If you don't serve customers at your business address, remove your address from your Business Profile.' Service areas are set by city or postal code (no radius), up to 20. A hybrid business needs permanent on-site signage to count as a storefront; age-restricted businesses must have a storefront."
+    },
+    {
+      "source_id": "google-gbp-categories",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/7249669",
+      "locator": "Understand business categories; add or edit categories",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Select a primary category that best describes your business'; 'Do not select a category for every product or service. Instead, use a few categories from the provided list'. No numeric quota. Page does not address the business name."
+    },
+    {
+      "source_id": "google-gbp-verification",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://support.google.com/business/answer/7107242",
+      "locator": "Verification methods and re-verification",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Page 7107242 lists phone/text, email, live video call, postcard (code ~14 days, expires 30 days), instant (Search Console/bulk) and re-verification ('Get verified', 'Review issues', additional info). It no longer carries the video-recording rules itself; it links to 'Verify your business with a video recording' (answer/14271705), which states: 'An unedited, unique, and complete recording with no breaks', 'You must capture the footage live as pre-recorded videos aren't allowed', no 'Sensitive info like bank account, tax, or ID numbers', no 'Other people's faces', and show location, existence, management."
+    },
+    {
+      "source_id": "google-gbp-video-verification",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/14271705",
+      "locator": "Prepare for recording; service-area business requirements",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'An unedited, unique, and complete recording with no breaks'; 'You must capture the footage live as pre-recorded videos aren't allowed'; exclude 'Sensitive info like bank account, tax, or ID numbers', 'Private info about you or others', 'Other people's faces'. SAB section: record street signs/landmarks at business address, show tools/equipment, 'Prove that you manage or represent the business.'"
+    },
+    {
+      "source_id": "google-gbp-posts",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/7342169",
+      "locator": "Post types, scheduling, status, and tips",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Post types are Updates, Offers and Events. Scheduling has a 'Repeats' option (weekly/monthly/custom). Statuses are Live, Pending and Not approved. There is no required posting frequency or photo cadence. The only time rule: 'Posts older than 6 months are archived unless a date range is set.'"
+    },
+    {
+      "source_id": "google-gbp-reviews",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/3474050",
+      "locator": "Read and reply to reviews; reply moderation",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Reply flow present. 'Replies usually take up to 10 minutes to review, but sometimes a review can take up to 30 days.' No reply deadline. No ranking claim, only 'Helpful and positive replies ... can show that you're responsive'."
+    },
+    {
+      "source_id": "google-gbp-qanda-api-changelog",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/my-business/content/qanda/change-log",
+      "locator": "v1 2025-11-03 Q&A API deprecation complete",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "v1 2025-11-03: 'The My Business Q&A API was discontinued on November 3, 2025.' 2025-09-15 announcement cites 'updating the Q&A functionality and user experience'. No newer entries."
+    },
+    {
+      "source_id": "google-gbp-api-changelog",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/my-business/content/change-log",
+      "locator": "v4.9 New Features: 2026-10-09 Food Menus Dietary Restrictions; 2026-07-24 review_reply_url; 2026-07-01 Policy Violation",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Footer 'Last updated 2026-11-02 UTC' (ledger 2026-10-09), but no entries after 2026-10-09. v4.9: 2026-10-09 DietaryRestriction GLUTEN_FREE/DAIRY_FREE via accounts.locations.getFoodMenus/updateFoodMenus; 2026-07-24 reviewReplyUrl via reviews.get, reviews.list, batchGetReviews; 2026-07-01 ReviewReply PolicyViolation via reviews.list, batchGetReviews."
+    },
+    {
+      "source_id": "google-gbp-media-post-policy",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/7213077",
+      "locator": "Posts including contact information; hotel-post restrictions; linked prohibited and restricted content",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Title now 'Business Profile photos, videos & posts content policy'. Google 'may remove posts with unverified contact information' (phone, email, social handles); suggests 'Call now' button. Hotels can post but cannot make offer posts or mention/link deals, promotions, special offers, discounts. Prohibited and restricted content policies apply; linked separate page. No claims listed for this source."
+    },
+    {
+      "source_id": "google-maps-prohibited-content",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/contributionpolicy/answer/7400114",
+      "locator": "Fake engagement; rating manipulation; personal information",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Prohibited: reviews 'paid for, directly or in kind'; merchants must not 'Offer incentives – such as payment, discounts, free goods and/or services' for posting, revising or removing reviews; must not 'selectively solicit positive reviews'; must not have staff solicit a set number of reviews or specific content; no conflict-of-interest reviews; no unusual review patterns; no personal information without consent."
+    },
+    {
+      "source_id": "google-maps-ugc-policy",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/contributionpolicy/answer/7422880",
+      "locator": "Real experiences; place questions and answers; enforcement",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "The overview page says 'posts or edits must be based on real experiences'. Enforcement is by removal through automated models or operators, plus account restriction or suspension. The detail is on the linked 'Prohibited & restricted content' page (answer/7400114): incentives 'such as payment, discounts, free goods and/or services - in exchange for posting any review or revision or removal of a negative review'; conflict of interest; 'selectively solicit positive reviews'; no 'certain number of reviews' or 'specific content' requests. Q&A is mentioned only as reportable content ('place questions or answers'). Ask Maps is not mentioned."
+    },
+    {
+      "source_id": "google-maps-content-use",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/contributionpolicy/answer/7412443",
+      "locator": "Subjective content; beta questions; machine learning and generative AI",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Subjective content still lists 'place question or answer' as content that may appear publicly; beta questions: answers 'may not be displayed publicly during the experiment'; ML/gen-AI section present. No mention of Ask Maps or Q&A sunset."
+    },
+    {
+      "source_id": "google-maps-ask-maps-launch",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/",
+      "locator": "Ask anything about any place; initial rollout scope",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Published 2026-03-12, no update note. Ask Maps is 'a new conversational experience that answers complex, real-world questions'; rollout U.S. and India on Android and iOS, desktop 'coming soon'. Nothing on Business Profile Q&A."
+    },
+    {
+      "source_id": "google-local-ranking",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/7091",
+      "locator": "Relevance, distance, prominence; reviews",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Local results are mainly based on relevance, distance, and popularity' (subheading still 'Prominence'). 'More reviews and positive ratings can help your business's local ranking.' 'There's no way to request or pay for a better local ranking on Google.' No weights given."
+    },
+    {
+      "source_id": "google-gbp-policy-overview",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/13762416",
+      "locator": "Policy overview and linked requirements",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Sections: prohibited and restricted content, account-level restrictions, eligibility, ownership, posting restrictions, rejection reasons, other publish failures. Links to the eligibility and ownership, misrepresentation and other policies. Nothing marked new."
+    },
+    {
+      "source_id": "google-gbp-restrictions",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/14114287",
+      "locator": "Restrictions and enforcement",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "For Fake Engagement violations: new reviews blocked for a set period, existing reviews unpublished, a consumer-facing warning, violating reviews removed. Email notice before a restriction and an appeal path. Nothing marked new."
+    },
+    {
+      "source_id": "google-gbp-get-reviews",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/3474122",
+      "locator": "Permitted review requests",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'You can ask customers to visit a Google link or scan a QR code'; 'Offering incentives, like free or discounted goods or services, in exchange for customers to post reviews, change reviews, or remove negative reviews is considered fake & misleading content and is strictly prohibited.'"
+    },
+    {
+      "source_id": "google-gbp-report-reviews",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/4596773",
+      "locator": "Review reporting workflow",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Workflow: report from profile or Reviews Management Tool; statuses 'Decision pending' / 'Report reviewed - no policy violation' / 'Escalated'; one-time appeal (up to 10 reviews); evaluation 'several days'; EEA merchants can report third-party reviews. No dated change notice."
+    },
+    {
+      "source_id": "google-gbp-missing-reviews",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/10313341",
+      "locator": "Review delay and removal causes",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Title 'About missing or delayed reviews'. Causes: policy checks (a few days), merged profiles, older devices/Maps app, policy-violating removals not restored, Google 'might temporarily disable user-created content, including reviews'. No claims listed."
+    },
+    {
+      "source_id": "google-gbp-chat-call-history",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://support.google.com/business/answer/14919056",
+      "locator": "Chat and call history ended July 31, 2024",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'As of July 31, 2024, the chat and call history features are no longer available in your Business Profile.' Takeout was available until 2024-08-30."
+    },
+    {
+      "source_id": "google-gbp-api-overview",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/my-business/content/overview",
+      "locator": "API overview and authorization boundary",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2026-08-28 (same). Access requires a Google Account, a valid business reason, a Cloud project and a business website. Maps Platform is pointed to for retrieving local business info. The APIs let merchants 'control who co-manages their data'. No deprecations listed."
+    },
+    {
+      "source_id": "google-gbp-api-faq",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/my-business/content/faq",
+      "locator": "Access and usage FAQ",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Access by application with legitimate business reason, reviewed within 14 days, granted per Cloud project; default quota with increase form (denied if usage <70%); partners as managers not owners; no fake test listings."
+    },
+    {
+      "source_id": "google-gbp-rest-reference",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/my-business/reference/rest",
+      "locator": "Current REST resources and methods",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Last updated 2026-08-28 (same). Google My Business API v4/v1 resources (accounts, locations, verifications, questions/answers, localPosts, media, reviews, foodMenus etc.); account/admin/invitation methods and locations.transfer marked deprecated, no removal date."
+    },
+    {
+      "source_id": "google-places-policies",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/maps/documentation/places/web-service/policies",
+      "locator": "Attribution, caching, storage, and display requirements",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Storage/caching substance unchanged: cache/store only as permitted by Service Specific Terms; place IDs storable indefinitely; lat/lng cacheable 'for up to 30 consecutive calendar days'; 'Don't export, extract, or scrape Google Maps Content'. Attribution: note that requirements now use 'Google Maps' instead of 'Google' ('For new implementations, use \"Google Maps\"'), logo preferred, text 'Google Maps' where space limited, translate=\"no\"; transition timeline for existing 'Google' attributions to be published later. Author credit + googleMapsUri link required for photos/reviews; AI summary disclosure text must not be modified. No date visible in fetch (ledger had 2026-10-13); cannot confirm whether the Google Maps attribution note is newer than ledger."
+    },
+    {
+      "source_id": "google-places-release-notes",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/maps/documentation/places/web-service/release-notes",
+      "locator": "Places API release history",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Footer shows Last updated 2026-11-19, but there are no release entries after 2026-08-06. Latest entries: 2026-08-06 entrances and navigationPoints fields; 2026-05-20 transitStation; 2026-03-17 includeFutureOpeningBusinesses and openingDate."
+    },
+    {
+      "source_id": "google-maps-platform-terms",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://cloud.google.com/maps-platform/terms",
+      "locator": "License restrictions and service terms",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Last modified August 26, 2026' (same). 3.2.3(a) No Scraping: 'will not ... pre-fetch, index, store, reshare, or rehost Google Maps Content outside the services ... copy and save business names, addresses, or user reviews'; (b) No Caching: 'except as expressly permitted under the Maps Service Specific Terms'."
+    },
+    {
+      "source_id": "schema-localbusiness",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://schema.org/LocalBusiness",
+      "locator": "LocalBusiness type and properties",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'A particular physical business or branch of an organization'; parents Organization and Place; footer Schema.org V30.1 (2026-09-16). No Google rich-result guidance on the page."
+    },
+    {
+      "source_id": "schema-validator",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://validator.schema.org/",
+      "locator": "Schema.org syntax and vocabulary validation",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Reachable; 'Schema Markup Validator' tool UI only (validate button), no descriptive text, no mention of Google Rich Results Test."
+    },
+    {
+      "source_id": "google-rich-results-test",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://search.google.com/test/rich-results",
+      "locator": "Google rich-result eligibility test surface",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'Rich Results Test - Google Search Console'; tests a public URL or code for structured data that can produce rich results."
+    },
+    {
+      "source_id": "pew-ai-summary-click-study",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "locator": "Methods and findings for 68,879 searches from 900 U.S. adults",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "900 U.S. adults (KnowledgePanel Digital), March 2025 browsing, 68,879 searches (12,593 with an AI summary). Clicks on traditional results: 8% with a summary vs. 15% without. About 1% clicked a link inside the summary. No correction notice."
+    },
+    {
+      "source_id": "ahrefs-ai-overview-ctr-study",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/",
+      "locator": "February 2026 rerun: 300,000 keywords; desktop GSC December 2023 vs December 2025; correlational counterfactual",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "The page title is now 'Update: AI Overviews Reduce Clicks by 58%' (published 2026-02-04), not the ledger's '34.5%'. The locator matches: 300,000 keywords (150k with an AIO, 150k informational without), aggregated desktop GSC CTR, Dec 2023 vs Dec 2025, forecast-based comparison: 'correlates with a 58% lower average clickthrough rate for the top-ranking page' (0.016 actual vs 0.037 forecast)."
+    },
+    {
+      "source_id": "geo-kdd-2024",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://arxiv.org/abs/2311.09735",
+      "locator": "Abstract and contribution summary; verified via the arXiv author copy (2311.09735v3) because ACM returned HTTP 403",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "ACM landing page returned HTTP 403; verified against the arXiv author copy v3 (2024-06-28, accepted to KDD 2024). DOI resolves (302) to dl.acm.org/doi/10.1145/3637528.3671900, which returned HTTP 403 to the fetcher. Cross-check via arXiv 2311.09735: v3 2024-06-28 (current), 'Accepted to KDD 2024'; abstract: GEO 'can boost visibility by up to 40%' and efficacy varies across domains."
+    },
+    {
+      "source_id": "geo-citation-absorption-2026",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://doi.org/10.48550/arXiv.2604.25707",
+      "locator": "Abstract; 602-prompt cross-platform measurement",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "arXiv 2604.25707 v2 (2026-04-29) remains latest. Abstract: 602 controlled prompts, 21,143 search-layer citations, 18,151 fetched pages across ChatGPT, Google AI Overview/Gemini, Perplexity; 'citation breadth and citation depth diverge'."
+    },
+    {
+      "source_id": "doj-google-interaction-testimony",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://www.justice.gov/d9/2023-10/417254.pdf",
+      "locator": "PDF pp. 44–47; aggregated interaction evidence and NavBoost",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "PDF reachable (8.3 MB), title 'Direct Testimony of Prof. Michael D. Whinston, U.S., et al. v. Google LLC, October 16, 2023'. Extracted PDF pages 45-48: 'User interaction data is the source of Google's \"magic\"'; scale slides; p.48 'Google's NavBoost relies on user data...' quoting 'Navboost is the original click exploitation system and still the most potent.' Locator offset: NavBoost slide is PDF page 48 (pp. 44-47 cover query-scale and interaction-data slides)."
+    },
+    {
+      "source_id": "hbs-yelp-revenue-study",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://www.hbs.edu/ris/Publication%20Files/12-016_a7e4a5a2-03f9-490d-b093-8f951238dba2.pdf",
+      "locator": "Abstract; data and identification: Seattle restaurant revenues 2003-2009 and rounded Yelp star thresholds",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "The original download.aspx URL returned HTTP 403; the official HBS PDF of working paper 12-016 was inspected (abstract: rounding-threshold regression discontinuity, one-star increase leads to a 5-9 percent revenue increase, effect driven by independent restaurants)."
+    },
+    {
+      "source_id": "cipa-exif-31",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://www.cipa.jp/e/std/std-sec.html",
+      "locator": "Standards list and Exif 3.1 entry",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "'CIPA DC-008-Translation-2026, Exif Version 3.1' (2026-01-30, revised edition of DC-008-2024) still listed. Newer entries on the page: DC-007-Translation-2026 MPF (2026-08-19) and DC-010-2026 Exif metadata for XMP (2026-06-01). No GPS or ranking statements."
+    },
+    {
+      "source_id": "local-seo-brain-product-contract",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://github.com/AI-Marketing-Hub/local-seo-brain",
+      "locator": "docs/PRODUCT_BOUNDARIES.md, locally inspected; remote state unverified",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Repo public, last commit 2026-10-15 (1 commit). Remote docs/PRODUCT_BOUNDARIES.md is byte-identical to the local copy. Key lines: 'The product is read-only for external systems. It does not edit Google Business Profile, submit posts or Q&A, reply to reviews...'; 'No fabricated score, metric...'; 'No recommendation without a source, confidence, owner, and rollback'; 'Derived review notes omit reviewer names and per-review identity'; 'Current advice is controlled by the canonical source and claim ledgers plus deterministic overlays'. README: 'Nothing is posted or changed anywhere until you say yes.'"
+    },
+    {
+      "source_id": "google-generative-ai-content-guidance",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "locator": "Using generative AI content; accuracy, quality, relevance; give users context",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Footer 'Last updated 2026-12-01 UTC' (ledger 2026-10-01). Same substance: AI useful 'when researching a topic, and to add structure'; many pages without value 'may violate' scaled content abuse; 'manually factcheck and review all AI-generated content for accuracy and trustworthiness'; review applies to title, meta description, structured data, alt text; 'Give users context'. Also a Merchant Center paragraph: AI images need IPTC DigitalSourceType TrainedAlgorithmicMedia; AI product titles/descriptions labeled (cannot tell if new)."
+    },
+    {
+      "source_id": "google-search-aggregator-unit",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/aggregator-unit",
+      "locator": "Feature availability; eligibility criteria; direct data-feed integrations for local businesses",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "EEA: 'for queries related to hotels, flights, long distance trains or buses, products, local businesses, and things to do' (South Africa: hotels and flights only). Aggregators eligible 'when they are approved as a Vertical Search Service (VSS)' and 'must provide data ... by direct data feed integrations or real-time APIs'. 'For lodging, local business, and things to do queries, the feature is populated by direct data feed integrations.' Supplier: 'To provide visibility to direct providers, Google Search shows another feature alongside the aggregator feature' - supplier eligibility details are on a separate linked page, not this one."
+    },
+    {
+      "source_id": "google-search-supplier-unit",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "changed",
+      "inspected_url": "https://developers.google.com/search/docs/appearance/supplier-feature",
+      "locator": "Direct-provider eligibility; crawling; only alongside aggregator units",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Redirects to /search/docs/appearance/supplier-feature, renamed 'supplier feature'. Eligibility: the site must 'serve users in the EEA or South Africa' and be 'a direct provider' (hotel, brick-and-mortar business, plumber, ...). Queries: hotels, flights, trains/buses, products, local businesses and things to do; South Africa only for hotels and flights. 'The supplier feature only appears if the aggregator feature appears.' New: 'can also appear in AI Mode and AI Overviews for users in the EEA', which requires the site to be included in Search generative-AI features. The aggregator page confirms 'approved as a Vertical Search Service (VSS)' plus data feed or API integration."
+    },
+    {
+      "source_id": "google-site-reputation-eea-update-2026",
+      "reviewed_at": "2026-12-04",
+      "previous_verified_at": "2026-10-15",
+      "result": "unchanged",
+      "inspected_url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+      "locator": "August 30 enforcement effects by searcher region",
+      "scope": "global; claim-bearing passages, not a whole-page byte comparison",
+      "notes": "Blog post dated 2026-08-28: from 30 Aug, manual actions 'will have a different effect for those searching in the EEA'. Outside the EEA it 'will directly affect search results for the portion of the site affected'. In the EEA the portion 'may be separated in our systems so that, over time, it ranks independently.' No appended updates."
+    }
+  ]
+}
