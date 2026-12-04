@@ -185,7 +185,7 @@ def reviewed_asset_moves(base: str) -> dict[str, str]:
                 raise ValueError("withdrawn relocation does not match baseline bytes")
             allowed[old] = "D"
             continue
-        if (ROOT / old).exists() or target.is_symlink() or any(p.is_symlink() for p in target.parents) or not target.is_file() or len(original.stdout) != row["bytes"] or target.stat().st_size != row["bytes"] or hashlib.sha256(original.stdout).hexdigest() != digest or hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+        if (ROOT / old).exists() or target.is_symlink() or any((ROOT / p).is_symlink() for p in Path(new).parents if p != Path(".")) or not target.is_file() or len(original.stdout) != row["bytes"] or target.stat().st_size != row["bytes"] or hashlib.sha256(original.stdout).hexdigest() != digest or hashlib.sha256(target.read_bytes()).hexdigest() != digest:
             raise ValueError("asset relocation does not preserve baseline bytes")
         allowed[old] = "D"
         prior_target = subprocess.run(["git", "cat-file", "-e", f"{base}:{new}"], cwd=ROOT, capture_output=True)
