@@ -1,8 +1,8 @@
 ---
 type: "note"
 title: "{{title}}"
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "draft"
 ---
 
@@ -20,4 +20,4 @@ Write the current sourced truth here.
 
 ## Timeline
 
-- 2026-10-15 - Note created.
+- 2026-12-04 - Note created.

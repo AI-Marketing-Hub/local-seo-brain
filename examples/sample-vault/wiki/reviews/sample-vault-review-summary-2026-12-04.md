@@ -1,16 +1,16 @@
 ---
 type: "review-summary"
-title: "Review Summary (2026-10-15)"
+title: "Review Summary (2026-12-04)"
 location: "sample-vault"
 review_count: 8
 avg_rating: 4.50
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "observed"
 tags: ["type/review-summary", "domain/reviews", "privacy/derived"]
 ---
 
-# Review Summary (2026-10-15)
+# Review Summary (2026-12-04)
 
 ## Headline
 
@@ -30,7 +30,7 @@ professional, plumber, service, fair, excellent
 
 ## Source
 
-[[reviews-export-sample-vault-2026-10-15-2facece74728]]
+[[reviews-export-sample-vault-2026-12-04-2facece74728]]
 
 ## Refusal
 

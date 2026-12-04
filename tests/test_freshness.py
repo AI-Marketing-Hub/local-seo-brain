@@ -52,7 +52,7 @@ def main():
     for field, value in [("assessment", "banana"), ("confidence", "???")]:
         bad_overlay = copy.deepcopy(overlay); next(iter(bad_overlay["notes"].values()))[field] = value
         rejects(lambda: f.validate_overlays(bad_overlay, cm, sm))
-    review = json.loads((ROOT / "references/source-review-2026-10-15.json").read_text())
+    review = json.loads(max((ROOT / "references").glob("source-review-*.json")).read_text())
     assert len(review["reviews"]) == len(sm) == len({r["source_id"] for r in review["reviews"]})
     for row in review["reviews"]:
         assert row["source_id"] in sm and all(row.get(k) for k in ("reviewed_at", "result", "locator", "scope", "inspected_url"))

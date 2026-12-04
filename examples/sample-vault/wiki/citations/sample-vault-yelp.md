@@ -5,8 +5,8 @@ directory: "Yelp"
 url: "https://yelp.com/biz/demo-plumbing"
 status: "verified"
 location: "sample-vault"
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 tags: ["type/citation", "domain/citations"]
 ---
 
@@ -30,7 +30,7 @@ Queue entry. This export alone does not authorize a directory change.
 
 ## Source
 
-Ingested from [[citations-export-sample-vault-2026-10-15-6cb34216fcc6]] on 2026-10-15.
+Ingested from [[citations-export-sample-vault-2026-12-04-6cb34216fcc6]] on 2026-12-04.
 
 ## Related
 

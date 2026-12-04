@@ -156,9 +156,10 @@ def vault_mutation(vault: Path, *, dry_run: bool = False):
         os.close(fd)
 
 
-def install_immutable_raw(source: Path, target: Path, digest: str) -> None:
-    if target.is_symlink() or any(parent.is_symlink() for parent in target.parents):
-        raise SystemExit("ERROR: unsafe raw target")
+def install_immutable_raw(source: Path, target: Path, digest: str, *, vault: Path) -> None:
+    # Only components inside the vault matter; folders above it (such as
+    # macOS /var -> /private/var) are outside the mutation boundary.
+    reject_symlink_components(vault, target)
     if target.exists():
         if not target.is_file() or sha256(target) != digest:
             raise SystemExit("ERROR: immutable raw target hash mismatch")

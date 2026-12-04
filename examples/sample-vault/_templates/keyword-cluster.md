@@ -4,8 +4,8 @@ title: "{{title}}"
 cluster_slug: "{{slug}}"
 location: "{{location}}"
 intent: "transactional | informational | navigational | local-discovery"
-created: "2026-10-15"
-updated: "2026-10-15"
+created: "2026-12-04"
+updated: "2026-12-04"
 status: "draft"
 ---
 

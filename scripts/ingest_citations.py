@@ -53,7 +53,7 @@ def main() -> int:
         raw_dir = vault / ".raw" / "clients" / client / "citations"
         raw, digest = immutable_raw_target(raw_dir, source, today)
         if not args.dry_run:
-            install_immutable_raw(source, raw, digest)
+            install_immutable_raw(source, raw, digest, vault=vault)
         parse_source = source if args.dry_run else raw
 
         # 2. Parse CSV
@@ -63,7 +63,7 @@ def main() -> int:
             print(f"DRY-RUN: would ingest {len(rows)} {platform} citation rows for {client}/{location}")
             return 0
         raw_dir.mkdir(parents=True, exist_ok=True)
-        install_immutable_raw(source, raw, digest)
+        install_immutable_raw(source, raw, digest, vault=vault)
         update_raw_manifest(vault, raw_path=raw, digest=digest, kind="citations", as_of=today, client=client)
 
         # 3. Write source note

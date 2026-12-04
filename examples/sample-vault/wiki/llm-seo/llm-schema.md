@@ -3,14 +3,14 @@ type: "knowledge"
 title: "LLM Schema"
 folder: "llm-seo"
 created: "2026-10-15"
-updated: "2026-10-15"
+updated: "2026-12-04"
 status: "active"
 tags: ["type/knowledge", "domain/llm-seo", "evidence/accepted"]
 claim_ids: ["ai-features-no-special-requirements", "structured-data-formats", "structured-data-no-guarantee", "own-business-review-markup-ineligible", "operator-evidence-review"]
 assessment: "accepted"
 confidence: "EVIDENCE-BASED"
-verified_at: "2026-10-15"
-refresh_due: "2026-11-14"
+verified_at: "2026-12-04"
+refresh_due: "2027-01-03"
 seed_source: ".raw/source-material/LOCAL-seo-Knowledge-Base.md"
 seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b161"
 ---
@@ -21,8 +21,8 @@ seed_hash: "sha256:b9ad72ce8f09950826442f779bf3e3df4851cd13406b2841ab7d11b776f3b
 
 - Assessment: **accepted**
 - Confidence: **EVIDENCE-BASED**
-- Verified: **2026-10-15**
-- Refresh due: **2026-11-14**
+- Verified: **2026-12-04**
+- Refresh due: **2027-01-03**
 - Claim IDs: ai-features-no-special-requirements, structured-data-formats, structured-data-no-guarantee, own-business-review-markup-ineligible, operator-evidence-review
 
 ## Working guidance
@@ -37,7 +37,7 @@ Result: A factual markup review or Draft with syntax/eligibility checks, without
 
 ## Evidence and limits
 
-Google documents no additional technical requirements, mandatory special schema, or AI text file for eligibility in AI Overviews or AI Mode beyond ordinary Search requirements and policies. (Claim: ai-features-no-special-requirements; sources: google-ai-features, google-succeeding-ai-search.)
+Google documents no mandatory special schema, AI text file, or separate markup for eligibility in AI Overviews or AI Mode. Beyond ordinary Search requirements and policies, a site must stay included in the Search Console generative AI features control, which is on by default. (Claim: ai-features-no-special-requirements; sources: google-ai-features, google-gen-ai-control.)
 
 Google Search supports JSON-LD, Microdata, and RDFa for structured data; JSON-LD is recommended for maintainability but is not the only supported format. (Claim: structured-data-formats; sources: google-structured-data-guidelines, google-structured-data-intro.)
 

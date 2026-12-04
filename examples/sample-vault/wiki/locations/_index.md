@@ -2,7 +2,7 @@
 type: "index"
 title: "Locations Hub"
 created: "2026-05-19"
-updated: "2026-10-15"
+updated: "2026-12-04"
 status: "active"
 tags: ["domain/local-seo", "type/index", "domain/locations"]
 ---
