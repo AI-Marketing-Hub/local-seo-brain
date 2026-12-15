@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ingest a geo-grid rank-tracker scan (Local Falcon, GeoRanker, Local Viking CSV).
+Ingest a geo-grid rank-tracker scan from any tool that writes CSV.
 
 Writes:
   - Raw copy under .raw/clients/<client>/geogrid/
