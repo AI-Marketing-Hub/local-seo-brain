@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ingest a citation export (Whitespark, BrightLocal, Moz Local, or generic CSV).
+Ingest a citation export from any tool that writes CSV (directory, URL, status).
 
 Writes:
   - Raw copy under .raw/clients/<client>/citations/
@@ -18,13 +18,6 @@ import re
 from pathlib import Path
 
 from runtime import touch_note_updated, vault_mutation, immutable_raw_target, install_immutable_raw, parse_as_of, require_source, require_vault, safe_slug, update_raw_manifest
-
-
-KNOWN_HEADERS = {
-    "whitespark": {"directory", "url", "status"},
-    "brightlocal": {"directory_name", "listing_url", "accuracy"},
-    "moz_local": {"location_name", "directory", "listing_status"},
-}
 
 
 def main() -> int:
@@ -57,10 +50,9 @@ def main() -> int:
         parse_source = source if args.dry_run else raw
 
         # 2. Parse CSV
-        rows, header = read_csv(parse_source, limit=args.limit)
-        platform = detect_platform(header)
+        rows = read_csv(parse_source, limit=args.limit)
         if args.dry_run:
-            print(f"DRY-RUN: would ingest {len(rows)} {platform} citation rows for {client}/{location}")
+            print(f"DRY-RUN: would ingest {len(rows)} citation rows for {client}/{location}")
             return 0
         raw_dir.mkdir(parents=True, exist_ok=True)
         install_immutable_raw(source, raw, digest)
@@ -70,7 +62,7 @@ def main() -> int:
         src_slug = safe_slug(f"Citations Export {client} {today} {digest[:12]}")
         src_path = vault / "wiki" / "sources" / f"{src_slug}.md"
         src_path.write_text(
-            source_note(src_slug, raw.relative_to(vault).as_posix(), digest, len(rows), platform, today, location),
+            source_note(src_slug, raw.relative_to(vault).as_posix(), digest, len(rows), today, location),
             encoding="utf-8",
         )
 
@@ -95,29 +87,19 @@ def main() -> int:
         for slug in cit_slugs:
             update_hub(vault, "citations", slug, today)
 
-        append_log(vault, f"Citation export ingested for {client} ({platform}, {len(cit_slugs)} citations).", today)
+        append_log(vault, f"Citation export ingested for {client} ({len(cit_slugs)} citations).", today)
         print(f"OK: {len(cit_slugs)} citation notes written. Source: {src_path}")
         return 0
 
-def read_csv(path: Path, *, limit: int) -> tuple[list[dict[str, str]], list[str]]:
+def read_csv(path: Path, *, limit: int) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
-    header: list[str] = []
     with path.open("r", encoding="utf-8", errors="replace", newline="") as fh:
         reader = csv.DictReader(fh)
-        header = [h.lower().strip() for h in (reader.fieldnames or [])]
         for i, row in enumerate(reader):
             if i >= limit:
                 break
             rows.append({(k or "").lower().strip(): (v or "").strip() for k, v in row.items()})
-    return rows, header
-
-
-def detect_platform(header: list[str]) -> str:
-    cols = set(header)
-    for name, expected in KNOWN_HEADERS.items():
-        if expected.issubset(cols):
-            return name
-    return "generic"
+    return rows
 
 
 def pick_field(row: dict[str, str], keys: list[str]) -> str:
@@ -127,7 +109,7 @@ def pick_field(row: dict[str, str], keys: list[str]) -> str:
     return ""
 
 
-def source_note(slug: str, raw_rel: str, digest: str, count: int, platform: str, today: str, location: str) -> str:
+def source_note(slug: str, raw_rel: str, digest: str, count: int, today: str, location: str) -> str:
     return f"""---
 type: "source"
 title: "Citations Export ({today})"
@@ -139,7 +121,6 @@ source_kind: "citation-csv-export"
 source_path: "{raw_rel}"
 source_hash: "sha256:{digest}"
 location: "{location}"
-platform: "{platform}"
 ---
 
 # Citations Export ({today})
@@ -149,12 +130,11 @@ platform: "{platform}"
 - Path: `{raw_rel}`
 - SHA-256: `{digest}`
 - Retrieved: {today}
-- Platform: {platform}
 - Rows ingested: {count}
 
 ## Compiled Truth
 
-Citation snapshot for [[{location}]] from a {platform} export. {count} directory
+Citation snapshot for [[{location}]] from a CSV export. {count} directory
 listings were materialized as individual notes under `wiki/citations/`.
 
 This adapter captures only the directory name, URL, and exported status. It

@@ -9,7 +9,6 @@ source_kind: "citation-csv-export"
 source_path: ".raw/clients/sample-vault/citations/2026-10-15-6cb34216fcc6-sample-citations.csv"
 source_hash: "sha256:6cb34216fcc62b084165bdefcc45c4653a88d9bd0f7d1fd2c4a62eb6e4725cec"
 location: "sample-vault"
-platform: "whitespark"
 ---
 
 # Citations Export (2026-10-15)
@@ -19,12 +18,11 @@ platform: "whitespark"
 - Path: `.raw/clients/sample-vault/citations/2026-10-15-6cb34216fcc6-sample-citations.csv`
 - SHA-256: `6cb34216fcc62b084165bdefcc45c4653a88d9bd0f7d1fd2c4a62eb6e4725cec`
 - Retrieved: 2026-10-15
-- Platform: whitespark
 - Rows ingested: 8
 
 ## Compiled Truth
 
-Citation snapshot for [[sample-vault]] from a whitespark export. 8 directory
+Citation snapshot for [[sample-vault]] from a CSV export. 8 directory
 listings were materialized as individual notes under `wiki/citations/`.
 
 This adapter captures only the directory name, URL, and exported status. It

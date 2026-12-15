@@ -4,6 +4,7 @@
 
 ### Changed
 
+- `scripts/ingest_citations.py` and `scripts/ingest_geogrid.py` describe their input as a plain CSV export and no longer name or detect specific tools. The same files still import. The citation source note no longer carries a `platform` field, and the sample vault was rebuilt.
 - Rewrote `README.md` in plain language for local business owners and agencies. The technical content moved unchanged into a collapsed "For engineers and contributors" section.
 - Added original light and dark README visuals under `assets/svg/` (map pack, how it works, refusals) with provenance in `assets/NOTICE.md`.
 - Replaced the SSH clone line in the README with the HTTPS URL.
