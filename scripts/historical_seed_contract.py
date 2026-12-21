@@ -41,7 +41,7 @@ def render_outline(seed: Path) -> int:
         "seed_sha256": digest,
         "notes": sorted(seed_notes_from_text(seed.read_text(encoding="utf-8"))),
     }
-    SEED_OUTLINE.write_text(json.dumps(outline, indent=2) + "\n", encoding="utf-8")
+    SEED_OUTLINE.write_text(json.dumps(outline, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"Historical seed outline rendered: {len(outline['notes'])} note IDs")
     return 0
 

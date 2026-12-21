@@ -43,7 +43,7 @@ def scaffold(parent: Path, name: str = "test-client") -> Path:
 def tree_hash(root: Path, *, exclude_names: set[str] | None = None) -> str:
     excluded = exclude_names or set()
     digest = hashlib.sha256()
-    for path in sorted(item for item in root.rglob("*") if item.is_file() and not item.is_symlink()):
+    for path in sorted((item for item in root.rglob("*") if item.is_file() and not item.is_symlink()), key=lambda item: item.as_posix()):
         if path.name in excluded:
             continue
         rel = path.relative_to(root).as_posix()
@@ -57,5 +57,5 @@ def tree_hash(root: Path, *, exclude_names: set[str] | None = None) -> str:
 def file_snapshot(root: Path) -> dict[str, str]:
     return {
         path.relative_to(root).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
-        for path in sorted(item for item in root.rglob("*") if item.is_file() and not item.is_symlink())
+        for path in sorted((item for item in root.rglob("*") if item.is_file() and not item.is_symlink()), key=lambda item: item.as_posix())
     }

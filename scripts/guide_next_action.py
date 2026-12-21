@@ -28,13 +28,13 @@ def main() -> int:
         print("Next: needs_input, inspect source evidence before client recommendations")
         return 1
     try:
-        sources = json.loads(ledger.read_text())["sources"]
+        sources = json.loads(ledger.read_text(encoding="utf-8"))["sources"]
         sources = list(sources.values()) if isinstance(sources, dict) else sources
         due = [s.get("canonical_id", s.get("id", "unknown")) for s in sources
                if s.get("review_status", s.get("review_state")) == "active"
                and date.fromisoformat(s["refresh_due"]) <= reviewed_on]
         due += [p.relative_to(vault).as_posix() for p in (vault / "wiki").rglob("*.md")
-                if (m := re.search(r'^refresh_due:\s*[\"\']?(\d{4}-\d{2}-\d{2})', p.read_text(), re.M))
+                if (m := re.search(r'^refresh_due:\s*[\"\']?(\d{4}-\d{2}-\d{2})', p.read_text(encoding="utf-8"), re.M))
                 and date.fromisoformat(m.group(1)) <= reviewed_on]
     except (ValueError, KeyError, TypeError):
         raise SystemExit("ERROR: invalid evidence metadata; review before client recommendations")

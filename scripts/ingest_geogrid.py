@@ -76,7 +76,7 @@ def main() -> int:
         src_path = vault / "wiki" / "sources" / f"{src_slug}.md"
         src_path.write_text(
             source_note(src_slug, raw.relative_to(vault).as_posix(), digest, len(scans), len(by_keyword), today, location, header),
-            encoding="utf-8",
+            encoding="utf-8", newline="\n"
         )
 
         # 4. Per-keyword notes
@@ -90,7 +90,7 @@ def main() -> int:
             top3_share = by_keyword_top3[kw] / by_keyword_coverage[kw] if by_keyword_coverage[kw] else 0.0
             path.write_text(
                 keyword_note(slug, kw, location, ranks, avg, top3_share, src_slug, today),
-                encoding="utf-8",
+                encoding="utf-8", newline="\n"
             )
             written.append(slug)
 
@@ -248,7 +248,7 @@ def update_hub(vault: Path, folder: str, slug: str, today: str) -> None:
             text = re.sub(r"## Notes\n", f"## Notes\n\n{link}\n", text, count=1)
         else:
             text = text.rstrip() + f"\n\n## Notes\n\n{link}\n"
-    hub.write_text(text, encoding="utf-8")
+    hub.write_text(text, encoding="utf-8", newline="\n")
     touch_note_updated(hub, today)
 
 
@@ -257,7 +257,7 @@ def append_log(vault: Path, message: str, today: str) -> None:
     text = log.read_text(encoding="utf-8") if log.exists() else "# Log\n"
     line = f"- {today} - {message}"
     if line not in text:
-        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8")
+        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8", newline="\n")
         touch_note_updated(log, today)
 
 

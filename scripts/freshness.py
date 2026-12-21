@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def policy() -> dict:
-    data = json.loads((ROOT / "references/freshness-policy.json").read_text())
+    data = json.loads((ROOT / "references/freshness-policy.json").read_text(encoding="utf-8"))
     if data.get("schema") != "local-seo-brain.freshness-policy.v1" or data.get("default_days") != 30:
         raise ValueError("invalid freshness policy")
     if not isinstance(data.get("source_days"), dict) or any(type(v) is not int or v not in {7, 14} for v in data["source_days"].values()):

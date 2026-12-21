@@ -123,7 +123,7 @@ def main() -> int:
         print(f"DRY-RUN: would render {target}")
         return 0
     out_dir.mkdir(parents=True, exist_ok=True)
-    target.write_text(RELATIONSHIP_SVG, encoding="utf-8")
+    target.write_text(RELATIONSHIP_SVG, encoding="utf-8", newline="\n")
     print(target)
     return 0
 

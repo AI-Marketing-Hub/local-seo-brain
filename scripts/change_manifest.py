@@ -113,7 +113,7 @@ def main() -> int:
         print(f"Change manifest passed: {output}")
         return 0
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(expected, encoding="utf-8")
+    output.write_text(expected, encoding="utf-8", newline="\n")
     print(f"Rendered {output}")
     return 0
 

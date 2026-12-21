@@ -155,7 +155,7 @@ def reviewed_asset_moves(base: str) -> dict[str, str]:
     path = ROOT / "references/asset-retention.json"
     if not path.is_file():
         return {}
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("schema") != "local-seo-brain.asset-retention.v1":
         raise ValueError("asset-retention schema mismatch")
     allowed = {}
@@ -199,7 +199,7 @@ def reviewed_asset_withdrawals(base: str) -> set[str]:
     path = ROOT / "references/asset-retention.json"
     if not path.is_file():
         return set()
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("schema") != "local-seo-brain.asset-retention.v1":
         raise ValueError("asset-retention schema mismatch")
     allowed: set[str] = set()

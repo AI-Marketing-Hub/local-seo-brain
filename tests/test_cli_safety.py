@@ -8,7 +8,7 @@ from _helpers import AS_OF, ROOT, file_snapshot, run, scaffold
 
 def main() -> int:
     before = file_snapshot(ROOT)
-    scripts = sorted((ROOT / "scripts").glob("*.py"))
+    scripts = sorted((ROOT / "scripts").glob("*.py"), key=lambda item: item.as_posix())
     for script in scripts:
         result = run(str(script.relative_to(ROOT)), "--help", check=False)
         assert result.returncode == 0, f"--help failed for {script.name}: {result.stderr}"

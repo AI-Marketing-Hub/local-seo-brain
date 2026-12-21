@@ -521,7 +521,7 @@ def main() -> int:
             return 0
         for path, expected in outputs.items():
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(expected, encoding="utf-8")
+            path.write_text(expected, encoding="utf-8", newline="\n")
         print(json.dumps({"rendered": len(outputs), "sources": len(sources), "claims": len(claims)}, sort_keys=True))
         return 0
     except (ContractError, ValueError, KeyError, TypeError) as exc:

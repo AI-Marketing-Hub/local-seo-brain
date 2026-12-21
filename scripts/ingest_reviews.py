@@ -68,7 +68,7 @@ def main() -> int:
         src_path = vault / "wiki" / "sources" / f"{src_slug}.md"
         src_path.write_text(
             source_note(src_slug, raw.relative_to(vault).as_posix(), digest, stats, today, location),
-            encoding="utf-8",
+            encoding="utf-8", newline="\n"
         )
 
         # 4. Write aggregated review summary note
@@ -76,7 +76,7 @@ def main() -> int:
         rev_dir.mkdir(parents=True, exist_ok=True)
         rev_slug = safe_slug(f"{client}-review-summary-{today}")
         rev_path = rev_dir / f"{rev_slug}.md"
-        rev_path.write_text(review_summary_note(rev_slug, stats, src_slug, location, today), encoding="utf-8")
+        rev_path.write_text(review_summary_note(rev_slug, stats, src_slug, location, today), encoding="utf-8", newline="\n")
 
         # 5. Hubs + log
         update_hub(vault, "sources", src_slug, today)
@@ -301,7 +301,7 @@ def update_hub(vault: Path, folder: str, slug: str, today: str) -> None:
             text = re.sub(r"## Notes\n", f"## Notes\n\n{link}\n", text, count=1)
         else:
             text = text.rstrip() + f"\n\n## Notes\n\n{link}\n"
-    hub.write_text(text, encoding="utf-8")
+    hub.write_text(text, encoding="utf-8", newline="\n")
     touch_note_updated(hub, today)
 
 
@@ -310,7 +310,7 @@ def append_log(vault: Path, message: str, today: str) -> None:
     text = log.read_text(encoding="utf-8") if log.exists() else "# Log\n"
     line = f"- {today} - {message}"
     if line not in text:
-        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8")
+        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8", newline="\n")
         touch_note_updated(log, today)
 
 

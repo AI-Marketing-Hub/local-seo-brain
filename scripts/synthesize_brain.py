@@ -16,7 +16,7 @@ def main() -> int:
     vault = require_vault(args.vault)
     with vault_mutation(vault, dry_run=args.dry_run):
         today = parse_as_of(args.as_of)
-        sources = sorted((vault / "wiki" / "sources").glob("*.md"))
+        sources = sorted((vault / "wiki" / "sources").glob("*.md"), key=lambda item: item.as_posix())
         sources = [p for p in sources if p.name != "_index.md"]
         source_links = [f"[[{p.stem}]]" for p in sources]
         source_block = "\n".join(f"- {link}" for link in source_links) or "- None yet"

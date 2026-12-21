@@ -53,7 +53,7 @@ def check_diff(baseline: str) -> list[str]:
 
 def version() -> str:
     import tomllib
-    return tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]["version"]
+    return tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 
 
 def checker_identity(root: Path, package: str, launcher: Path) -> dict:
@@ -61,7 +61,7 @@ def checker_identity(root: Path, package: str, launcher: Path) -> dict:
     if not folder.is_dir() or folder.is_symlink():
         raise ValueError(f"missing checker source package: {package}")
     rows = []
-    for path in sorted(folder.rglob("*")):
+    for path in sorted(folder.rglob("*"), key=lambda item: item.as_posix()):
         if "__pycache__" in path.parts or path.suffix == ".pyc":
             continue
         if path.is_symlink():
@@ -72,10 +72,10 @@ def checker_identity(root: Path, package: str, launcher: Path) -> dict:
     if package == "brainstein":
         import tomllib
         metadata = root / "pyproject.toml"
-        checker_version = tomllib.loads(metadata.read_text())["project"]["version"]
+        checker_version = tomllib.loads(metadata.read_text(encoding="utf-8"))["project"]["version"]
     else:
         metadata = root / ".claude-plugin/plugin.json"
-        checker_version = json.loads(metadata.read_text())["version"]
+        checker_version = json.loads(metadata.read_text(encoding="utf-8"))["version"]
     rows.append({"path": metadata.relative_to(root).as_posix(), "sha256": hashlib.sha256(metadata.read_bytes()).hexdigest()})
     return {"identity": package, "version": checker_version, "sha256": tree_hash(rows), "files": len(rows)}
 
@@ -86,7 +86,7 @@ def validate_receipt(data: dict, *, as_of: str, require_clean: bool = True) -> N
         raise ValueError("receipt must be an object")
     if data.get("schema") != SCHEMA or data.get("evaluation_date") != as_of or as_of != today:
         raise ValueError("receipt must use today's evaluation date")
-    snapshot = json.loads((ROOT / "references/source-ledger.json").read_text())["as_of"]
+    snapshot = json.loads((ROOT / "references/source-ledger.json").read_text(encoding="utf-8"))["as_of"]
     if data.get("evidence_date") != snapshot or date.fromisoformat(snapshot) > date.fromisoformat(as_of):
         raise ValueError("receipt evidence date mismatch")
     if data.get("version") != version() or data.get("git_head") != git("rev-parse", "HEAD"):
@@ -124,7 +124,7 @@ def main() -> int:
     out = Path(args.out).resolve()
     if out.is_relative_to(ROOT):
         raise SystemExit("ERROR: receipt output must be outside the reviewed tree")
-    snapshot = json.loads((ROOT / "references/source-ledger.json").read_text())["as_of"]
+    snapshot = json.loads((ROOT / "references/source-ledger.json").read_text(encoding="utf-8"))["as_of"]
     try:
         evaluated = date.fromisoformat(args.as_of)
         if evaluated != datetime.now(ZoneInfo("UTC")).date() or date.fromisoformat(snapshot) > evaluated:
@@ -185,7 +185,7 @@ def main() -> int:
                 data["brainstein_audit"] = json.loads(result.stdout)
             except ValueError:
                 data["brainstein_audit"] = {}
-            audit_file.write_text(json.dumps(data["brainstein_audit"]))
+            audit_file.write_text(json.dumps(data["brainstein_audit"]), encoding="utf-8", newline="\n")
         print(f"{name}: exit {result.returncode}", flush=True)
     scratch.cleanup()
     data["tree_unchanged"] = manifest() == before
@@ -198,7 +198,7 @@ def main() -> int:
         data["release_ready"] = False
         data["readiness_error"] = str(exc)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
+    out.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     return 0 if data["release_ready"] else 1
 
 

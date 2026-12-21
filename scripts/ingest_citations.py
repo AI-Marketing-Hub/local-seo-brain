@@ -63,7 +63,7 @@ def main() -> int:
         src_path = vault / "wiki" / "sources" / f"{src_slug}.md"
         src_path.write_text(
             source_note(src_slug, raw.relative_to(vault).as_posix(), digest, len(rows), today, location),
-            encoding="utf-8",
+            encoding="utf-8", newline="\n"
         )
 
         # 4. Write citation notes
@@ -78,7 +78,7 @@ def main() -> int:
             cit_path = cit_dir / f"{slug}.md"
             cit_path.write_text(
                 citation_note(slug, directory, url, status, location, src_slug, today),
-                encoding="utf-8",
+                encoding="utf-8", newline="\n"
             )
             cit_slugs.append(slug)
 
@@ -210,7 +210,7 @@ def update_hub(vault: Path, folder: str, slug: str, today: str) -> None:
             text = re.sub(r"## Notes\n", f"## Notes\n\n{link}\n", text, count=1)
         else:
             text = text.rstrip() + f"\n\n## Notes\n\n{link}\n"
-    hub.write_text(text, encoding="utf-8")
+    hub.write_text(text, encoding="utf-8", newline="\n")
     touch_note_updated(hub, today)
 
 
@@ -219,7 +219,7 @@ def append_log(vault: Path, message: str, today: str) -> None:
     text = log.read_text(encoding="utf-8") if log.exists() else "# Log\n"
     line = f"- {today} - {message}"
     if line not in text:
-        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8")
+        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8", newline="\n")
         touch_note_updated(log, today)
 
 

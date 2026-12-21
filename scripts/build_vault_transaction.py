@@ -98,7 +98,7 @@ def main() -> int:
     }
     out = Path(args.out).expanduser().resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(bundle, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(bundle, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"bundle": str(out), "scope": args.scope, "writes": len(writes)}, sort_keys=True))
     return 0
 
