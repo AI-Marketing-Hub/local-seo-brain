@@ -667,7 +667,7 @@ def normalize_frontmatter(vault: Path, as_of: str, defaults: dict) -> None:
     default_tags = defaults.get("tags", ["domain/local-seo"])
     if not isinstance(default_tags, list) or not all(isinstance(tag, str) for tag in default_tags):
         raise SystemExit("ERROR: overlay defaults.tags must be a string array")
-    for path in sorted((vault / "wiki").rglob("*.md")):
+    for path in sorted((vault / "wiki").rglob("*.md"), key=lambda item: item.as_posix()):
         text = path.read_text(encoding="utf-8")
         text = text.replace("{{date}}", as_of)
         if not text.startswith("---\n"):

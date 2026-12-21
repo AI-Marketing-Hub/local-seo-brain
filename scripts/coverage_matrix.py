@@ -52,7 +52,7 @@ def matrix_text() -> str:
         kind = "prompt" if "/prompts/" in rel else "chapter"
         claim_ids = entry["claim_ids"] or ["legacy-seed-boundary"]
         rows.append((full, kind, entry["assessment"], entry["confidence"], ", ".join(claim_ids)))
-    for path in sorted((ROOT / "assets/template-brain/wiki/freshness").glob("2026-*.md")):
+    for path in sorted((ROOT / "assets/template-brain/wiki/freshness").glob("2026-*.md"), key=lambda item: item.as_posix()):
         rel = path.relative_to(ROOT).as_posix()
         ids = sorted(set(claims_by_path.get(rel, [])))
         declared = re.search(r'^claim_ids:\s*(\[.*\])', path.read_text(encoding="utf-8"), re.M)

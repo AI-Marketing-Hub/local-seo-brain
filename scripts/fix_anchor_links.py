@@ -102,7 +102,7 @@ def main() -> int:
     slug_index = build_slug_index(wiki)
     total_fixed = 0
     total_unresolved: list[tuple[Path, str]] = []
-    for md in sorted(wiki.rglob("*.md")):
+    for md in sorted(wiki.rglob("*.md"), key=lambda item: item.as_posix()):
         if md.name == "_index.md":
             continue
         fixes, unresolved = fix_file(md, slug_index, dry_run=args.dry_run)

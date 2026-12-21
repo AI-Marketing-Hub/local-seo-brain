@@ -2,6 +2,10 @@
 
 ## Unreleased changes since 0.3.0, 2026-10-15
 
+### Fixed
+
+- The scripts and regression suite now run on native Windows. `scripts/runtime.py` locks the vault with `msvcrt` when `fcntl` is missing and skips the directory fsync where `os.O_DIRECTORY` does not exist. Every script reads and writes text as UTF-8 and writes LF line endings, and file lists are sorted by POSIX path, so hashes and the sample vault match Linux and macOS byte for byte. A new `* text=auto eol=lf` rule in `.gitattributes` keeps checkouts in LF under `core.autocrlf=true`. `tests/test_raw_integrity.py` skips its symlink case where symlinks cannot be created.
+
 ### Changed
 
 - `scripts/ingest_citations.py` and `scripts/ingest_geogrid.py` describe their input as a plain CSV export and no longer name or detect specific tools. The same files still import. The citation source note no longer carries a `platform` field, and the sample vault was rebuilt.

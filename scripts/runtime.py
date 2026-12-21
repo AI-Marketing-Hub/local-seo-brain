@@ -306,7 +306,7 @@ def directory_sha256(root: Path, *, exclude: set[str] | None = None) -> str:
     """Hash relative paths plus file bytes for a deterministic tree receipt."""
     ignored = exclude or set()
     digest = hashlib.sha256()
-    for path in sorted(item for item in root.rglob("*") if item.is_file() and not item.is_symlink()):
+    for path in sorted((item for item in root.rglob("*") if item.is_file() and not item.is_symlink()), key=lambda item: item.as_posix()):
         rel = path.relative_to(root).as_posix()
         if rel in ignored:
             continue

@@ -49,7 +49,7 @@ def main() -> int:
         # Template operations were not applied to this client. Keep their exact
         # journals in the repository and bind the copied input tree separately.
         digest = hashlib.sha256()
-        files = sorted(p for p in staged.rglob("*") if p.is_file())
+        files = sorted((p for p in staged.rglob("*") if p.is_file()), key=lambda item: item.as_posix())
         for path in files:
             digest.update(path.relative_to(staged).as_posix().encode() + b"\0")
             digest.update(path.read_bytes() + b"\0")

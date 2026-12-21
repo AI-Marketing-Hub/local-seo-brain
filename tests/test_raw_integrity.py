@@ -26,10 +26,16 @@ def main():
             assert run("scripts/synthesize_brain.py", "--vault", str(vault), "--as-of", AS_OF, check=False).returncode
         vault = scaffold(parent, "symlink")
         external = parent / "external.json"; external.write_text('{"schema":"local-seo-brain.raw-manifest.v1","sources":[]}')
-        manifest = vault / ".raw/.manifest.json"; manifest.unlink(); manifest.symlink_to(external)
-        before = external.read_bytes()
-        result = run("scripts/ingest_source.py", "--vault", str(vault), "--client", "symlink", "--file", str(ROOT / "tests/fixtures/sample-source.md"), "--as-of", AS_OF, "--dry-run", check=False)
-        assert result.returncode and external.read_bytes() == before
+        manifest = vault / ".raw/.manifest.json"; manifest.unlink()
+        try:
+            manifest.symlink_to(external)
+        except OSError:
+            # Windows needs Developer Mode or admin rights to create symlinks.
+            print("test_raw_integrity.py: symlink case skipped (cannot create symlinks here)")
+        else:
+            before = external.read_bytes()
+            result = run("scripts/ingest_source.py", "--vault", str(vault), "--client", "symlink", "--file", str(ROOT / "tests/fixtures/sample-source.md"), "--as-of", AS_OF, "--dry-run", check=False)
+            assert result.returncode and external.read_bytes() == before
         vault = scaffold(parent, "historical")
         seed = vault / ".raw/source-material/LOCAL-seo-Knowledge-Base.md"
         seed.parent.mkdir(parents=True, exist_ok=True)

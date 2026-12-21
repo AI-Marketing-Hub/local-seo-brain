@@ -61,7 +61,7 @@ def checker_identity(root: Path, package: str, launcher: Path) -> dict:
     if not folder.is_dir() or folder.is_symlink():
         raise ValueError(f"missing checker source package: {package}")
     rows = []
-    for path in sorted(folder.rglob("*")):
+    for path in sorted(folder.rglob("*"), key=lambda item: item.as_posix()):
         if "__pycache__" in path.parts or path.suffix == ".pyc":
             continue
         if path.is_symlink():
