@@ -54,7 +54,7 @@ def main() -> int:
             digest.update(path.relative_to(staged).as_posix().encode() + b"\0")
             digest.update(path.read_bytes() + b"\0")
         provenance = {"schema": "local-seo-brain.template-provenance.v1", "template_sha256": digest.hexdigest(), "template_files": len(files), "scaffold_as_of": today, "copied_transaction_history": False}
-        (staged / ".vault-meta/template-provenance.json").write_text(json.dumps(provenance, indent=2, sort_keys=True) + "\n")
+        (staged / ".vault-meta/template-provenance.json").write_text(json.dumps(provenance, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
         replacements = {"{{date}}": today, "{{client_name}}": args.client.replace("-", " ").title(), "{{owner}}": args.owner}
         for path in staged.rglob("*"):
             if ".raw" not in path.relative_to(staged).parts and path.is_file() and path.suffix in {".md", ".json", ".canvas", ".css"}:
@@ -63,7 +63,7 @@ def main() -> int:
                     text = text.replace(old, new)
                 if path.suffix == ".md":
                     text = "\n".join(line.rstrip() for line in text.splitlines()) + "\n"
-                path.write_text(text, encoding="utf-8")
+                path.write_text(text, encoding="utf-8", newline="\n")
         validate_raw_manifest(staged)
         if out.exists() or out.is_symlink():
             raise SystemExit("ERROR: output appeared during staging; refusing replacement")

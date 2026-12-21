@@ -381,7 +381,7 @@ def main() -> int:
         if new != text:
             injected += 1
             if not args.dry_run:
-                path.write_text(new, encoding="utf-8")
+                path.write_text(new, encoding="utf-8", newline="\n")
 
     print(f"Cross-linked: {injected} chapters")
     print(f"Skipped: {skipped}")

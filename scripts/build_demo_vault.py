@@ -47,17 +47,17 @@ def main() -> int:
             history = ROOT / "tests/fixtures/sample-history/.raw"
             shutil.copytree(history, built / ".raw", dirs_exist_ok=True)
             receipt = built / ".vault-meta/historical-seed.json"
-            data = json.loads(receipt.read_text())
+            data = json.loads(receipt.read_text(encoding="utf-8"))
             for row in data["files"]:
                 # Historical bundle files are operator-supplied; absent files keep their receipt.
                 if (built / row["path"]).is_file():
                     row["sha256"] = hashlib.sha256((built / row["path"]).read_bytes()).hexdigest()
-            receipt.write_text(json.dumps(data, indent=2) + "\n")
+            receipt.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8", newline="\n")
         if sample.exists():
             # A replace operation may add current fixtures but cannot discard or
             # rewrite stored historical material. Metadata is merged by path.
-            old_manifest = json.loads((sample / ".raw/.manifest.json").read_text())
-            new_manifest = json.loads((built / ".raw/.manifest.json").read_text())
+            old_manifest = json.loads((sample / ".raw/.manifest.json").read_text(encoding="utf-8"))
+            new_manifest = json.loads((built / ".raw/.manifest.json").read_text(encoding="utf-8"))
             rows = {row["path"]: row for row in new_manifest["sources"]}
             for source in (sample / ".raw").rglob("*"):
                 if not source.is_file() or source.name == ".manifest.json":
@@ -72,20 +72,20 @@ def main() -> int:
                     raise SystemExit("ERROR: sample raw manifest conflict")
                 rows[row["path"]] = row
             new_manifest["sources"] = sorted(rows.values(), key=lambda row: row["path"])
-            (built / ".raw/.manifest.json").write_text(json.dumps(new_manifest, indent=2, sort_keys=True) + "\n")
+            (built / ".raw/.manifest.json").write_text(json.dumps(new_manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
         common = ("--vault", str(built), "--client", client, "--as-of", as_of)
         run("scripts/ingest_source.py", *common, "--file", "tests/fixtures/sample-source.md", "--label", "Sample Source")
         run("scripts/ingest_gbp.py", *common, "--file", "tests/fixtures/sample-gbp.csv")
         run("scripts/ingest_citations.py", *common, "--file", "tests/fixtures/sample-citations.csv")
         run("scripts/ingest_reviews.py", *common, "--file", "tests/fixtures/sample-reviews.json")
         run("scripts/ingest_geogrid.py", *common, "--file", "tests/fixtures/sample-geogrid.csv")
-        manifest = json.loads((built / ".raw/.manifest.json").read_text())
+        manifest = json.loads((built / ".raw/.manifest.json").read_text(encoding="utf-8"))
         historical = [row for row in manifest["sources"] if row["as_of"] < as_of]
         if historical:
             guide = built / "wiki/sources/Source Manifest Guide.md"
             lines = ["## Historical fixture receipts", "", "These synthetic fixture inputs are retained by pinned operation date. They are manifest-only history, not current business observations or recommendations.", "", "| Pinned date | Kind | Immutable raw path | SHA-256 |", "|---|---|---|---|"]
             lines += [f"| {row['as_of']} | {row['kind']} | `{row['path']}` | `{row['sha256']}` |" for row in historical]
-            guide.write_text(guide.read_text().replace("## Related", "\n".join(lines) + "\n\n## Related"))
+            guide.write_text(guide.read_text(encoding="utf-8").replace("## Related", "\n".join(lines) + "\n\n## Related"), encoding="utf-8", newline="\n")
         run("scripts/synthesize_brain.py", "--vault", str(built), "--as-of", as_of)
         run("scripts/generate_vault_visuals.py", "--vault", str(built))
         run("scripts/render_brain_report.py", "--vault", str(built), "--html-only")

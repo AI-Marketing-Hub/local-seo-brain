@@ -55,7 +55,7 @@ def matrix_text() -> str:
     for path in sorted((ROOT / "assets/template-brain/wiki/freshness").glob("2026-*.md")):
         rel = path.relative_to(ROOT).as_posix()
         ids = sorted(set(claims_by_path.get(rel, [])))
-        declared = re.search(r'^claim_ids:\s*(\[.*\])', path.read_text(), re.M)
+        declared = re.search(r'^claim_ids:\s*(\[.*\])', path.read_text(encoding="utf-8"), re.M)
         if declared and set(json.loads(declared.group(1))) != set(ids):
             raise SystemExit(f"ERROR: freshness note claim locations disagree: {rel}")
         rows.append((rel, "freshness", "claim-ledger", "mixed", ", ".join(ids) or "no material claim"))
@@ -69,7 +69,7 @@ def matrix_text() -> str:
         rows.append((rel, "public-doc", disposition, "historical" if historical else "scoped", ", ".join(ids) or "no independent empirical assertion"))
     for rel in sorted(path.relative_to(ROOT).as_posix() for path in (ROOT / "scripts").glob("*.py")):
         ids = sorted(set(claims_by_path.get(rel, [])))
-        tests = json.loads((ROOT / "data/behavior-contracts.json").read_text()).get(rel, [])
+        tests = json.loads((ROOT / "data/behavior-contracts.json").read_text(encoding="utf-8")).get(rel, [])
         if any(not (ROOT / test).is_file() for test in tests):
             raise SystemExit(f"ERROR: missing behavior test for {rel}")
         rows.append((rel, "script", "behavioral checks" if tests else "untested", "local-check" if tests else "unknown", ", ".join(tests) or "untested"))
@@ -98,7 +98,7 @@ def main() -> int:
             raise SystemExit("ERROR: references/claim-coverage-matrix.md has drift")
         print("Coverage matrix check passed")
         return 0
-    OUTPUT.write_text(expected, encoding="utf-8")
+    OUTPUT.write_text(expected, encoding="utf-8", newline="\n")
     print(OUTPUT)
     return 0
 

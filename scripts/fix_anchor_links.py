@@ -87,7 +87,7 @@ def fix_file(path: Path, slug_index: dict[str, Path], *, dry_run: bool = False) 
 
     new = MD_LINK_RE.sub(repl, text)
     if new != text and not dry_run:
-        path.write_text(new, encoding="utf-8")
+        path.write_text(new, encoding="utf-8", newline="\n")
     return fixes, unresolved
 
 

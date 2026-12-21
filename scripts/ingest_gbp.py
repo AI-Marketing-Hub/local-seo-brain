@@ -60,7 +60,7 @@ def main() -> int:
         src_title = f"GBP Export - {client} - {today}"
         src_slug = safe_slug(f"{src_title} {digest[:12]}")
         src_path = src_dir / f"{src_slug}.md"
-        src_path.write_text(source_note(src_title, raw.relative_to(vault).as_posix(), digest, summary, today, location), encoding="utf-8")
+        src_path.write_text(source_note(src_title, raw.relative_to(vault).as_posix(), digest, summary, today, location), encoding="utf-8", newline="\n")
 
         # 4. Append/update location note
         loc_dir = vault / "wiki" / "locations"
@@ -70,9 +70,9 @@ def main() -> int:
             existing = loc_path.read_text(encoding="utf-8")
             entry = f"\n- {today} - GBP export ingested → [[{src_slug}]] (sha256:{digest[:8]})"
             if entry.strip() not in existing:
-                loc_path.write_text(existing.rstrip() + entry + "\n", encoding="utf-8")
+                loc_path.write_text(existing.rstrip() + entry + "\n", encoding="utf-8", newline="\n")
         else:
-            loc_path.write_text(location_note(location, client, today, src_slug, digest), encoding="utf-8")
+            loc_path.write_text(location_note(location, client, today, src_slug, digest), encoding="utf-8", newline="\n")
 
         # 5. Update hubs
         update_hub(vault, "sources", src_slug, today)
@@ -211,7 +211,7 @@ def update_hub(vault: Path, folder: str, slug: str, today: str) -> None:
             text = re.sub(r"## Notes\n", f"## Notes\n\n{link}\n", text, count=1)
         else:
             text = text.rstrip() + f"\n\n## Notes\n\n{link}\n"
-    hub.write_text(text, encoding="utf-8")
+    hub.write_text(text, encoding="utf-8", newline="\n")
     touch_note_updated(hub, today)
 
 
@@ -220,7 +220,7 @@ def append_log(vault: Path, message: str, today: str) -> None:
     text = log.read_text(encoding="utf-8") if log.exists() else "# Log\n"
     line = f"- {today} - {message}"
     if line not in text:
-        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8")
+        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8", newline="\n")
         touch_note_updated(log, today)
 
 

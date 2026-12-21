@@ -97,7 +97,7 @@ def update_sources_hub(vault: Path, stem: str, today: str) -> None:
     link = f"[[{stem}]]"
     if link not in text:
         text = text.rstrip() + f"\n- {link}\n"
-    hub.write_text(text, encoding="utf-8")
+    hub.write_text(text, encoding="utf-8", newline="\n")
     touch_note_updated(hub, today)
 
 
@@ -106,7 +106,7 @@ def append_log(vault: Path, message: str, today: str) -> None:
     text = log.read_text(encoding="utf-8") if log.exists() else "# Log\n"
     line = f"- {today} - {message}"
     if line not in text:
-        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8")
+        log.write_text(text.rstrip() + f"\n{line}\n", encoding="utf-8", newline="\n")
         touch_note_updated(log, today)
 
 

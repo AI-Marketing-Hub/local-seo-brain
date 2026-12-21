@@ -7,13 +7,46 @@ import json
 import re
 import os
 import tempfile
-import fcntl
 from contextlib import contextmanager
 from datetime import date
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
+
+try:  # POSIX
+    import fcntl
+except ImportError:  # Windows
+    fcntl = None
+    import msvcrt
+
+# Windows has no O_NOFOLLOW; reject_symlink_components() already refuses a
+# symlinked lock path before the open on every platform.
+_O_NOFOLLOW = getattr(os, "O_NOFOLLOW", 0)
+
+
+def _try_lock(fd: int) -> bool:
+    """Take an exclusive, non-blocking lock on fd. Return False if it is held."""
+    if fcntl is not None:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return False
+        return True
+    os.lseek(fd, 0, os.SEEK_SET)
+    try:
+        msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)
+    except OSError:
+        return False
+    return True
+
+
+def _unlock(fd: int) -> None:
+    if fcntl is not None:
+        fcntl.flock(fd, fcntl.LOCK_UN)
+        return
+    os.lseek(fd, 0, os.SEEK_SET)
+    msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)
 
 
 def parse_as_of(value: str) -> str:
@@ -88,7 +121,7 @@ def validate_raw_manifest(vault: Path) -> None:
     reject_symlink_components(vault, historical)
     if historical.is_file():
         try:
-            for row in json.loads(historical.read_text())["files"]:
+            for row in json.loads(historical.read_text(encoding="utf-8"))["files"]:
                 target = vault / row["path"]
                 reject_symlink_components(vault, target)
                 if target.is_symlink() or target.is_dir():
@@ -143,16 +176,17 @@ def vault_mutation(vault: Path, *, dry_run: bool = False):
     lock = vault / ".vault-meta" / "ingest.lock"
     reject_symlink_components(vault, lock)
     lock.parent.mkdir(parents=True, exist_ok=True)
-    fd = os.open(lock, os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+    fd = os.open(lock, os.O_CREAT | os.O_RDWR | _O_NOFOLLOW, 0o600)
+    locked = False
     try:
-        try:
-            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError:
+        if not _try_lock(fd):
             raise SystemExit("ERROR: another vault mutation is in progress; retry after it completes")
+        locked = True
         validate_raw_manifest(vault)
         yield
     finally:
-        fcntl.flock(fd, fcntl.LOCK_UN)
+        if locked:
+            _unlock(fd)
         os.close(fd)
 
 
@@ -223,6 +257,18 @@ def update_raw_manifest(
     return write_text(manifest, json_text(data), dry_run=dry_run)
 
 
+def _fsync_directory(directory: Path) -> None:
+    """Flush a directory entry after a rename. Windows cannot open directories
+    this way, and NTFS journals the rename itself, so it is a no-op there."""
+    if not hasattr(os, "O_DIRECTORY"):
+        return
+    fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
 def write_text(path: Path, text: str, *, dry_run: bool = False) -> bool:
     normalized = text.rstrip() + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == normalized:
@@ -231,16 +277,13 @@ def write_text(path: Path, text: str, *, dry_run: bool = False) -> bool:
         path.parent.mkdir(parents=True, exist_ok=True)
         fd, temporary = tempfile.mkstemp(prefix=".write-", dir=path.parent)
         try:
-            with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            # newline="\n" keeps LF bytes on Windows so hashes match other platforms.
+            with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
                 handle.write(normalized)
                 handle.flush()
                 os.fsync(handle.fileno())
             os.replace(temporary, path)
-            directory = os.open(path.parent, os.O_RDONLY | os.O_DIRECTORY)
-            try:
-                os.fsync(directory)
-            finally:
-                os.close(directory)
+            _fsync_directory(path.parent)
         finally:
             Path(temporary).unlink(missing_ok=True)
     return True

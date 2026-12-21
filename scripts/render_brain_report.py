@@ -56,7 +56,7 @@ def main() -> int:
 <html><head><meta charset="utf-8"><title>Local SEO Brain Weekly Report</title>
 <style>body{{font-family:Inter,Arial,sans-serif;max-width:860px;margin:40px auto;line-height:1.55;color:#172033}} h1{{color:#2f7f87}}</style>
 </head><body>{body}</body></html>
-""", encoding="utf-8")
+""", encoding="utf-8", newline="\n")
     print(out)
     return 0
 

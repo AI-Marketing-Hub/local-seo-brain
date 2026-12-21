@@ -238,7 +238,7 @@ def main() -> int:
         log_text = log.read_text(encoding="utf-8")
         line = f"\n- {today} - Seed knowledge base ingested. Chapters: {sum(len(v) for v in written.values())}. Prompts: {len(prompts_written)}."
         if line not in log_text:
-            log.write_text(log_text.rstrip() + line + "\n", encoding="utf-8")
+            log.write_text(log_text.rstrip() + line + "\n", encoding="utf-8", newline="\n")
             touch_note_updated(log, today)
 
     # 9. Report
@@ -285,8 +285,8 @@ def load_overlay(path: Path, as_of: str) -> dict:
             raise SystemExit(f"ERROR: replacement overlay has no body: {rel}")
     from freshness import validate_overlays
     root = Path(__file__).resolve().parent.parent
-    claims = json.loads((root / "references/claim-ledger.json").read_text())["claims"]
-    sources = json.loads((root / "references/source-ledger.json").read_text())["sources"]
+    claims = json.loads((root / "references/claim-ledger.json").read_text(encoding="utf-8"))["claims"]
+    sources = json.loads((root / "references/source-ledger.json").read_text(encoding="utf-8"))["sources"]
     try:
         validate_overlays(data, {c["id"]: c for c in claims}, {s["id"]: s for s in sources}, expected_as_of=as_of)
     except (ValueError, KeyError) as exc:
@@ -513,7 +513,7 @@ def write_chapter_note(
     )
     rendered_body = historical_body(body, overlay)
     md = f"{fm}\n# {title}\n\n{evidence_block(overlay)}\n\n{rendered_body}{prompts_block}\n\n## Related\n\n{related}\n"
-    path.write_text(md, encoding="utf-8")
+    path.write_text(md, encoding="utf-8", newline="\n")
 
 
 def write_prompt_note(
@@ -561,7 +561,7 @@ def write_prompt_note(
         f"- [[wiki/prompts/_index|Prompts Hub]]\n"
         f"- [[Index]]\n"
     )
-    path.write_text(md, encoding="utf-8")
+    path.write_text(md, encoding="utf-8", newline="\n")
 
 
 def chapter_related_links(folder: str) -> str:
@@ -592,7 +592,7 @@ def chapter_related_links(folder: str) -> str:
 
 def write_folder_hub(vault: Path, folder: str, slugs: list[str], today: str) -> None:
     pretty = hub_name(folder)
-    note_lines = "\n".join(f"- [[{slug}]] - " + re.search(r'^assessment: "(.+)"', (vault / "wiki" / folder / f"{slug}.md").read_text(), re.M).group(1) for slug in sorted(slugs)) or "- None yet"
+    note_lines = "\n".join(f"- [[{slug}]] - " + re.search(r'^assessment: "(.+)"', (vault / "wiki" / folder / f"{slug}.md").read_text(encoding="utf-8"), re.M).group(1) for slug in sorted(slugs)) or "- None yet"
     text = (
         "---\n"
         f'type: "index"\n'
@@ -613,7 +613,7 @@ def write_folder_hub(vault: Path, folder: str, slugs: list[str], today: str) -> 
         "## Maintenance\n\n"
         f"Keep this hub linked to every note in `wiki/{folder}/`.\n"
     )
-    (vault / "wiki" / folder / "_index.md").write_text(text, encoding="utf-8")
+    (vault / "wiki" / folder / "_index.md").write_text(text, encoding="utf-8", newline="\n")
 
 
 def hub_name(folder: str) -> str:
@@ -655,7 +655,7 @@ def write_prompts_hub(vault: Path, prompts: list[tuple[str, str, str]], today: s
         "## Maintenance\n\n"
         "When you add a new prompt, link it from its parent chapter and add a row here.\n"
     )
-    (vault / "wiki" / "prompts" / "_index.md").write_text(text, encoding="utf-8")
+    (vault / "wiki" / "prompts" / "_index.md").write_text(text, encoding="utf-8", newline="\n")
 
 
 def escape_yaml(value: str) -> str:
@@ -689,7 +689,7 @@ def normalize_frontmatter(vault: Path, as_of: str, defaults: dict) -> None:
         if additions:
             frontmatter = frontmatter.rstrip() + "\n" + "\n".join(additions)
         normalized = f"---\n{frontmatter}\n---\n{body}"
-        path.write_text(normalized, encoding="utf-8")
+        path.write_text(normalized, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
